@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "description": "KVKK uyumlu, sentetik/kılavuz özeti Türkçe tıbbi RAG değerlendirme seti (Bilge-embedding-1B benchmark)",
+    "language": "tr",
+    "synthetic": true,
+    "version": "1.0"
+  },
+  "corpus": [
+    {"id": "doc_01", "title": "Tip 2 Diyabet Tanı Kriterleri", "text": "Tip 2 diyabet tanısı için açlık plazma glukozunun 126 mg/dL ve üzeri olması, HbA1c değerinin %6.5 ve üzeri olması, 75 g OGTT ikinci saat değerinin 200 mg/dL ve üzeri olması veya klasik semptomlarla birlikte rastgele glukozun 200 mg/dL ve üzeri saptanması gerekir. Asemptomatik hastalarda ikinci bir günde test tekrarı şarttır."},
+    {"id": "doc_02", "title": "Diyabetik Ketoasidoz Yönetimi", "text": "Diyabetik ketoasidoz (DKA) tedavisinin temel taşları izotonik sıvı resüsitasyonu, intravenöz regüler insülin infüzyonu ve potasyum replasmanıdır. Serum potasyumu 3.3 mEq/L altındaysa insülin başlatılmadan önce potasyum düzeltilmelidir."},
+    {"id": "doc_03", "title": "Akut İskemik İnme İlk Müdahale", "text": "Akut fokal nörolojik defisitle gelen hastada ilk adım kontrastsız beyin BT ile intrakraniyal kanamanın dışlanmasıdır. Uygun hastalarda semptom başlangıcından itibaren ilk 4.5 saat içinde intravenöz trombolitik tedavi (alteplaz) değerlendirilir."},
+    {"id": "doc_04", "title": "Akut Bakteriyel Menenjit Ampirik Tedavi", "text": "Bakteriyel menenjit şüphesinde kraniyal BT veya lomber ponksiyon gecikecekse kan kültürü alındıktan hemen sonra ampirik IV antibiyotik başlanmalıdır. Tedavinin gecikmesi mortaliteyi anlamlı artırır."},
+    {"id": "doc_05", "title": "Gebelikte Hipertansiyon İlaç Güvenliği", "text": "Gebelikte hipertansiyon tedavisinde labetalol, nifedipin ve metildopa güvenli ilk basamak seçeneklerdendir. ACE inhibitörleri ve ARB grubu ilaçlar fetal böbrek hasarı ve teratojenite nedeniyle kontrendikedir."},
+    {"id": "doc_06", "title": "Warfarin Doz Aşımı ve INR Takibi", "text": "Warfarin kullanan ve aktif kanaması olmayan hastalarda INR 4.5 ile 10 arasındaysa genellikle ilaç geçici olarak kesilir veya doz azaltılır ve yakın INR takibi yapılır. Majör kanamada 4 faktörlü protrombin kompleks konsantresi ve IV K vitamini kullanılır."},
+    {"id": "doc_07", "title": "Toplum Kökenli Pnömoni ve Penisilin Alerjisi", "text": "Ayaktan veya yatan toplum kökenli pnömonide penisilin alerjisi bulunan erişkinlerde solunum florokinolonları (örneğin levofloksasin veya moksifloksasin) alternatif ampirik seçenek olarak kullanılabilir."},
+    {"id": "doc_08", "title": "Anafilaksi Acil Yaklaşımı", "text": "Anafilakside ilk ve hayat kurtarıcı tedavi uyluk anterolateral bölgesine intramüsküler adrenalin (epinefrin) uygulanmasıdır. Antihistaminikler ve kortikosteroidler yardımcıdır, adrenalinin yerini tutmaz."},
+    {"id": "doc_09", "title": "KVKK ve Sağlık Verisi Anonimleştirme", "text": "6698 sayılı KVKK kapsamında sağlık verileri özel nitelikli kişisel veridir. Klinik araştırmalarda açık metin notlardaki ad, TC kimlik numarası, telefon, tarih ve protokol numaralarının kimliksizleştirilmesi ve yeniden kimliklendirme riskinin azaltılması gerekir."},
+    {"id": "doc_10", "title": "Astım Atağında İlk Basamak Tedavi", "text": "Akut astım atağında kısa etkili beta-2 agonist (salbutamol) inhalasyonu, gerekirse ipratropium bromür eklenmesi, oksijen satürasyonu hedefi doğrultusunda oksijen desteği ve erken sistemik kortikosteroid verilir."},
+    {"id": "doc_11", "title": "Akut Böbrek Hasarı KDIGO Kriterleri", "text": "KDIGO ölçütlerine göre akut böbrek hasarı tanısı, serum kreatinin değerinin 48 saat içinde 0.3 mg/dL veya daha fazla artması, 7 gün içinde bazalin 1.5 katına çıkması ya da idrar çıkışının 6 saat boyunca 0.5 mL/kg/saat altına düşmesi ile konur."},
+    {"id": "doc_12", "title": "Sağlıkta Yapay Zeka ve İnsan Gözetimi", "text": "Tıbbi karar destek sistemlerinde büyük dil modelleri halüsinasyon ve kılavuz eksiltme riski taşıyabilir. Klinik kullanımda insan-döngüsünde (human-in-the-loop) hekim onayı, kaynak gösterimi ve TİTCK/SaMD sınırlarının gözetilmesi zorunludur."}
+  ],
+  "queries": [
+    {"id": "q_01", "query": "Asemptomatik hastada diyabet tanısı için HbA1c eşiği nedir ve tekrar gerekir mi?", "relevant_doc_ids": ["doc_01"]},
+    {"id": "q_02", "query": "DKA'da potasyum 3.3'ün altındaysa insülin hemen başlanır mı?", "relevant_doc_ids": ["doc_02"]},
+    {"id": "q_03", "query": "İnme şüphesinde trombolizden önce neden kontrastsız BT çekilir?", "relevant_doc_ids": ["doc_03"]},
+    {"id": "q_04", "query": "Menenjit hastasında lomber ponksiyon gecikirse antibiyotik beklenmeli mi?", "relevant_doc_ids": ["doc_04"]},
+    {"id": "q_05", "query": "Gebe hastada ACE inhibitörü veya ARB kullanmak güvenli midir?", "relevant_doc_ids": ["doc_05"]},
+    {"id": "q_06", "query": "Kanaması olmayan warfarin hastasında INR 5 civarındaysa nasıl yönetilir?", "relevant_doc_ids": ["doc_06"]},
+    {"id": "q_07", "query": "Anafilakside hayat kurtarıcı ilk ilaç hangisidir ve nereden yapılır?", "relevant_doc_ids": ["doc_08"]},
+    {"id": "q_08", "query": "Epikriz notları yapay zeka ile paylaşılmadan önce hangi yasa gereği maskelenmelidir?", "relevant_doc_ids": ["doc_09"]}
+  ]
+}

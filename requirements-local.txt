@@ -1,0 +1,6 @@
+# Yerel Mac CPU analizleri için hafif bağımlılıklar (0 Compute Unit)
+transformers>=5.0.0
+tokenizers>=0.21.0
+huggingface_hub>=0.30.0
+numpy>=1.26.0
+pandas>=2.2.0
