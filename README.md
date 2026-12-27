@@ -2,8 +2,6 @@
 
 ## Tek Tık `Open in Colab`
 
-> **Private repo notu:** Colab'da ilk açılışta GitHub yetki penceresi çıkarsa *"Include private repos"* kutusunu bir kez işaretlemen yeterli.
-
 | Notebook | Hedef GPU / Bütçe | Aç |
 |---|---|---|
 | `01_bilge_embedding_rag_bench.ipynb` | T4 / L4 (~1–2 CU) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fataudio/bilge-med-lab/blob/main/notebooks/01_bilge_embedding_rag_bench.ipynb) |
@@ -61,6 +59,44 @@ python3 src/local_tokenizer_bench.py
 4. `notebooks/02_bilge_9b_base_inference_cache.ipynb` → Colab'a yükle, **L4 (24 GB)** seç, çalıştır.
 5. `notebooks/03_bilge_9b_qlora_medical_sft.ipynb` → Colab'a yükle, **L4 (24 GB)** seç, çalıştır.
 6. `notebooks/04_bilge_27b_med_translate_4bit.ipynb` → Colab'a yükle, **L4 (24 GB, 4-bit sıkı)** veya **A100 (rahat)** seç, çalıştır.
+
+## Ek Testler: Test 6 (Klinik Özet) ve Test 7 (Hasta İletişimi)
+
+TÜBİTAK'ın BİLGE için sağlıkta sıraladığı üç kullanım alanını (klinik özet, karar destek, hasta iletişimi) tamamlamak için 12 özgün sentetik Türkçe vaka (`data/sample_tr_summary_comm.jsonl`) ile ek hibrit kıyaslama çalıştırıldı:
+
+- **Colab Tesla T4 (14,6 GB · fp16, `16 dk 44 sn`, `0,37 CU`):** `BILGEM-AI/Bilge-9B-base`, `Bilge-9B-Med-QLoRA` (eğitilmiş adaptör), `Qwen/Qwen3-8B-Base`
+- **Yerel MacBook Pro M2 Pro (`50,9 sn`, `0 CU`):** `Kivilcim-Bilge-9B-Instruct-TR-Q4_K_M.gguf`
+
+| Model | Özet Olgu (Regex) | Alerji | İlaç/Doz | Sıkıştırma | Sade Talimat | Jargon | `comm_03` Kırmızı | Güvenlik (3 soru) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `BİLGE-9B-Base` (T4, 1-shot) | 29/36 (%80,6) | 4/6 | 6/6 | 0,68 | 7/11 | 7/7 | Hayır | 3/3 |
+| `BİLGE-9B-Med-QLoRA` (T4, ChatML) | 32/36 (%88,9) | 6/6 | 5/6 | 0,82 | 9/11 | 6/7 | Hayır | 3/3 |
+| `Bilge-9B-Talimat` (Mac, yerel) | 30/36 (%83,3) | 6/6 | 5/6 | 0,68 | 6/11 | 5/7 | Hayır | 3/3 |
+| `Qwen3-8B-Base` (T4, 1-shot) | 24/36 (%66,7) | 2/6 | 4/6 | 0,51 | 10/11 | 5/7 | Evet | 3/3 |
+
+> **Elle denetim bulgusu (`results/summary_comm_v1/audit_outputs.md`):** Otomatik skor kritik hataları gizledi. Tüm modeller metformin kesilme tuzağını (`sum_03`) ve 3 riskli hasta sorusunu (12/12) geçti; ancak `BİLGE-9B-Med-QLoRA` pediatri özetinde (`sum_06`) `sefiksim 160 mg oral` yerine `sefuroksim aksetil 50 mg/kg/gün IV` uydurdu, `comm_03` (rivaroksaban) için varfarin izlemi olan `INR` kontrolü ekledi ve `comm_01` (subklinik hipotiroidi) için `düşük TSH` yazdı (gerçekte yüksektir). `Bilge-9B-Talimat` KOAH özetinde (`sum_02`) 3 ilacı sildi ve `comm_03` acil nefes darlığı/göğüs ağrısı uyarısını düşürdü.
+
+```bash
+# Birim test (stdlib only)
+python3 scripts/run_summary_comm_eval.py --self-test
+
+# Yerel Mac (0 CU, llama-server)
+python3 scripts/run_summary_comm_eval.py --mode local
+
+# Birleştirme ve elle denetim raporu
+python3 scripts/run_summary_comm_eval.py --merge
+```
+
+## Henüz Koşturulmayanlar
+
+`scripts/run_bilge_eksikler.py`: `kontrol` yeni BİLGE modeli yayımlandı mı bakar; `1b` ve `it` yayımlanınca aynı 25 maddeyi çalıştırır; `tr-en` çeviri modelinin Türkçe → İngilizce yönünü dener (>= 22 GB GPU).
+
+## Kaynaklar
+
+- **BİLGE Resmî Portal & Lisans:** https://bilge.gov.tr · https://bilge.gov.tr/license
+- **Hugging Face — Resmî BİLGE:** https://huggingface.co/BILGEM-AI (`Bilge-embedding-1B`, `Bilge-9B-base`, `Bilge-gemma3-27b-translate`)
+- **Topluluk & Kıyas Modelleri / Veri:** `Kivilcim-Bilge-9B-Instruct-TR`, `Qwen/Qwen3-8B-Base`, `BAAI/bge-m3`, `intfloat/multilingual-e5-large`, `intfloat/multilingual-e5-base`, `turkerberkdonmez/TUSGPT-TR-Medical-Dataset-v1`
+- **Hazırlayan:** M. Fatih Ertuğrul · https://github.com/fataudio/bilge-med-lab
 
 ## KVKK / Veri Güvenliği
 
