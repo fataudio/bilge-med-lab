@@ -13,8 +13,6 @@ TÜBİTAK BİLGEM'in **BİLGE** açık ağırlıklı Türkçe model ailesini (`B
 
 > **Sürüm gereksinimi:** Resmî model kartı uyarınca `transformers>=5` ve `dtype=` parametresi kullanılır (`torch_dtype=` yerine).
 
-> Bu depo kasıtlı olarak Obsidian Vault dışındadır (`/Users/fat/Developer/bilge-med-lab/`). Akademik rapor ve notlar Vault içindeki `10-Notes/Tıp-Bilişimi/Bilge-Modeli-Tip-Bilisimi-Analizi.md` dosyasında yaşar.
-
 ## Mimari: Kneez Usulü Hibrit Akış
 
 1. **Yerel Mac CPU (0 CU):** Veri hazırlığı, tokenizer kıyaslaması (`src/local_tokenizer_bench.py`) ve değerlendirme metrikleri (`src/eval_metrics.py`: `Recall@1/3`, `MRR`, KVKK `missed_pii`, `Cohen's κ`, `Krippendorff's α`).
