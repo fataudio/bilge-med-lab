@@ -2,9 +2,11 @@
 
 TÜBİTAK BİLGEM’in açık yayımladığı Türkçe **BİLGE** modellerini tıp bilişiminde sınayan deneyler: tıbbi arama, klinik metin işleme, çeviri, ek eğitim ve modele “bilmiyorum” demeyi öğretme.
 
-> Araştırma amaçlıdır. Çıktıları hiçbir hekim değerlendirmedi; hasta için kullanılmamalıdır.
+[![BİLGE sunum dergisi kapağı — 33 sayfalık PDF'i aç](docs/dergi-kapak.png)](docs/Dergi.pdf)
 
-**Yöntemin tamamı, 13 deney:** [PDF](docs/Yontem.pdf) · [Markdown](docs/YONTEM.md)
+**Sunum dergisi (33 sayfa, ilk testler):** [PDF](docs/Dergi.pdf) · **Yöntemin tamamı (13 deney):** [PDF](docs/Yontem.pdf) · [Markdown](docs/YONTEM.md)
+
+> Araştırma amaçlıdır. Çıktıları hiçbir hekim değerlendirmedi; hasta için kullanılmamalıdır.
 
 ## Deneyler ve sonuçlar
 
@@ -59,7 +61,7 @@ python scripts/dogrula.py
 
 | Klasör | İçerik |
 |---|---|
-| `docs/` | Bütün deneylerin yöntemi |
+| `docs/` | Sunum dergisi (`Dergi.pdf`, 33 sayfa) ve bütün deneylerin yöntemi (`Yontem.pdf`, `YONTEM.md`) |
 | `data/` | Yapay klinik örnekler; `bilmiyorum_v1` ve `bilmiyorum_v2` eğitim ve test soruları |
 | `scripts/` | Veri üretme, eğitim, puanlama ve istatistik betikleri |
 | `notebooks/` | Colab defterleri |
