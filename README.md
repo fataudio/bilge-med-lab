@@ -39,6 +39,10 @@ Modele var olmayan 324 tıbbi isim sorduk. Örneğin “Onuralp tekniği riskler
 
 İki model aynı yanlış ret oranına (%5) getirilince 28 puanlık fark 5 puana iniyor (%95 güven aralığı −3 ile +12). Kazancın çoğu daha iyi ayırt etmekten değil, daha kolay “bilmiyorum” demekten geliyor.
 
+![ROC eğrileri: eğitimsiz, az kalıp ve çok kalıp](docs/grafik/roc.svg)
+
+ROC eğrileri. Sol üst köşeye yaklaşan eğri daha iyi ayırt eder. Çok kalıp ile az kalıbın eğrileri birbirine yakın, noktaları ise uzak: çok kalıp esas olarak daha sık “bilmiyorum” diyor. Noktalar Colab’daki cevaplardan, çizgiler Mac’teki puanlardan geldiği için nokta tam çizginin üstüne düşmeyebilir. Diğer şekiller [yöntem belgesinde](docs/YONTEM.md).
+
 ## Sayıları kendin denetle
 
 Ekran kartı gerekmez, MacBook’ta 2–3 dakika sürer. Deney 1–12’nin ana sayılarını kayıtlardan okur ya da ham cevaplardan hesaplar ve beklenen değerlerle karşılaştırır.

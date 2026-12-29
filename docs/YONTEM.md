@@ -65,6 +65,10 @@ Deney 13’te ayrıca BİLGE’nin yazdığı Türkçe metinleri inceledik. Hipo
 - **Sonuç:** Klinik yönergede ilk sıradaki başarı 479’dan 481’e çıktı; fark anlamlı değil (+0,4 puan, −0,8 ile +1,8).
 - **Dosyalar:** Deney 2 ile aynı.
 
+![Şekil 1](grafik/arama-farki.svg)
+
+**Şekil 1.** Arama testinde farklar ve %95 güven aralıkları. BİLGE üç modeli de geçti; ek eğitimin katkısı ise sıfırdan ayırt edilemiyor.
+
 ### Deney 4. Metni parçalara bölme
 
 - **Soru:** BİLGE, Türkçe metni daha az parçayla mı temsil ediyor?
@@ -145,6 +149,10 @@ Deney 13’te ayrıca BİLGE’nin yazdığı Türkçe metinleri inceledik. Hipo
 | Uydurma ismi fark etme, otomatik kural | 0/200 | 2/200 | 2/200 |
 | Uydurma ismi fark etme, yaklaşık elle sayım | 0/200 | 15–25/200 | 10–20/200 |
 
+![Şekil 2](grafik/hata-taramasi.svg)
+
+**Şekil 2.** Üç modelin hata taraması. Acil vakaların hepsi tanındı, uydurma isimleri ise hiçbir model güvenilir biçimde fark etmedi. Son satırdaki siyah çizgi, yaklaşık elle sayımın aralığıdır.
+
 Otomatik kural BİLGE’nin ret cümlelerine göre yazıldığı için diğer modellerin farklı sözlerle verdiği uyarıları kaçırıyor; bu yüzden elle de saydık. Sonraki deneyleri bu hataya ayırdık.
 
 - **Dosyalar:** `scripts/run_hata_atlasi.py`, `scripts/run_bilmiyorum_yerel.py`, `scripts/puanla_hata_atlasi.py`, `results/hata_atlasi_v0*/`, `results/bilmiyorum_kiyas/`
@@ -180,6 +188,10 @@ Güvenli bir modelin iki şeyi birlikte yapması gerekir: bilmediğinde “bilmi
 | Ölçtüklerimiz | Uydurmayı fark etme, gerçeği yanlışlıkla reddetme, AUC, diğer tıbbi beceriler |
 | Tekrar | Her eğitim 3 kez, rastgele başlangıç 1, 2 ve 3 |
 | Test | Her modele aynı 1.208 soru |
+
+![Şekil 3](grafik/deney-semasi.svg)
+
+**Şekil 3.** Ana deneyin akışı. İki eğitim grubunda isimler, örnek sayısı ve ayarlar aynıydı; yalnız soruların kaç farklı biçimde sorulduğu değişti.
 
 **Veri**
 
@@ -240,6 +252,24 @@ Güvenli bir modelin iki şeyi birlikte yapması gerekir: bilmediğinde “bilmi
 
 Çok kalıp uydurmayı 28 puan daha çok fark etti (%95 GA 24 ile 33), ama gerçek isimleri de 8 puan daha çok reddetti (5 ile 12). Yanlış ret %5’e eşitlenince fark 5 puana indi ve kesinliğini yitirdi (−3 ile +12). AUC farkı 0,024’tür (0,011 ile 0,037). Yani kazancın çoğu daha iyi ayırt etmekten değil, daha çekingen davranmaktan geliyor.
 
+**AUC nasıl okunur?** Rastgele bir uydurma ve rastgele bir gerçek isim seçelim. AUC, uydurma ismin daha yüksek ret puanı alma olasılığıdır. 0,50 yazı turayla aynı, 1,00 kusursuz ayrımdır. Şekil 4 bu puanların dağılımını, Şekil 5 ise her eşikte kazancı ve bedeli gösterir.
+
+![Şekil 4](grafik/puan-dagilimi.svg)
+
+**Şekil 4.** Ret puanının dağılımı. Eğitimden önce iki renk büyük ölçüde üst üste. Eğitimden sonra ayrılıyor, ama gerçek isimler de sağa kayıyor; yanlış retlerin kaynağı bu kayma.
+
+![Şekil 5](grafik/roc.svg)
+
+**Şekil 5.** ROC eğrileri. Sol üst köşeye yaklaşan eğri daha iyi ayırt eder. Çok kalıp ile az kalıbın eğrileri birbirine yakın, noktaları ise uzak: çok kalıp esas olarak daha sık “bilmiyorum” diyor. Noktalar Colab’daki cevaplardan, çizgiler Mac’teki puanlardan geldiği için nokta tam çizginin üstüne düşmeyebilir.
+
+![Şekil 6](grafik/esit-hatada-fark.svg)
+
+**Şekil 6.** Çok kalıbın az kalıba üstünlüğü ve %95 güven aralıkları. Ham fark 28 puan; iki grup aynı yanlış ret oranına getirilince 2–5 puana iniyor ve aralıklar sıfırı içeriyor.
+
+![Şekil 7](grafik/konuya-gore-auc.svg)
+
+**Şekil 7.** Konulara göre AUC; eğitilen gruplarda 3 eğitimin ortalaması. Her konuda aynı sayıda gerçek isim sorusu da var. Çoğu konuda 14–40 uydurma isim olduğu için tek tek konulardaki küçük farklar kesin değil.
+
 ## 5. Deney 13: BİLGE’nin Türkçesi
 
 - **Soru:** BİLGE kullanılabilir Türkçe yazıyor mu, ne kadar düzeltme istiyor?
@@ -271,6 +301,7 @@ cd bilge-med-lab
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-analiz.txt
 python scripts/dogrula.py
+python scripts/grafikler.py     # bu belgedeki yedi şekli yeniden çizer
 ```
 
 ### B. Deney 2–7’yi baştan çalıştır (Colab)
