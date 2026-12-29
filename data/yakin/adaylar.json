@@ -1,0 +1,926 @@
+{
+ "y_yazim": [
+  {
+   "ad": "alprazolem",
+   "kaynak": "alprazolam"
+  },
+  {
+   "ad": "ametriptilin",
+   "kaynak": "amitriptilin"
+  },
+  {
+   "ad": "azatioplin",
+   "kaynak": "azatioprin"
+  },
+  {
+   "ad": "bevasizunab",
+   "kaynak": "bevasizumab"
+  },
+  {
+   "ad": "buprupion",
+   "kaynak": "bupropion"
+  },
+  {
+   "ad": "dapaglifrozin",
+   "kaynak": "dapagliflozin"
+  },
+  {
+   "ad": "deksametason",
+   "kaynak": "deksametazon"
+  },
+  {
+   "ad": "demosumab",
+   "kaynak": "denosumab"
+  },
+  {
+   "ad": "desmopreszin",
+   "kaynak": "desmopressin"
+  },
+  {
+   "ad": "doksolubisin",
+   "kaynak": "doksorubisin"
+  },
+  {
+   "ad": "donperidon",
+   "kaynak": "domperidon"
+  },
+  {
+   "ad": "empaglivlozin",
+   "kaynak": "empagliflozin"
+  },
+  {
+   "ad": "enalaprel",
+   "kaynak": "enalapril"
+  },
+  {
+   "ad": "ezatimib",
+   "kaynak": "ezetimib"
+  },
+  {
+   "ad": "fenilamin",
+   "kaynak": "feniramin"
+  },
+  {
+   "ad": "fenobalbital",
+   "kaynak": "fenobarbital"
+  },
+  {
+   "ad": "fenufibrat",
+   "kaynak": "fenofibrat"
+  },
+  {
+   "ad": "fentanel",
+   "kaynak": "fentanil"
+  },
+  {
+   "ad": "hidlokortizon",
+   "kaynak": "hidrokortizon"
+  },
+  {
+   "ad": "karvedelol",
+   "kaynak": "karvedilol"
+  },
+  {
+   "ad": "klendamisin",
+   "kaynak": "klindamisin"
+  },
+  {
+   "ad": "klozabin",
+   "kaynak": "klozapin"
+  },
+  {
+   "ad": "lizinopril",
+   "kaynak": "lisinopril"
+  },
+  {
+   "ad": "lorasepam",
+   "kaynak": "lorazepam"
+  },
+  {
+   "ad": "metromidazol",
+   "kaynak": "metronidazol"
+  },
+  {
+   "ad": "mitazolam",
+   "kaynak": "midazolam"
+  },
+  {
+   "ad": "mirtazabin",
+   "kaynak": "mirtazapin"
+  },
+  {
+   "ad": "misoprosdol",
+   "kaynak": "misoprostol"
+  },
+  {
+   "ad": "moksifloksazin",
+   "kaynak": "moksifloksasin"
+  },
+  {
+   "ad": "nifedepin",
+   "kaynak": "nifedipin"
+  },
+  {
+   "ad": "oksitozin",
+   "kaynak": "oksitosin"
+  },
+  {
+   "ad": "okskarbazapin",
+   "kaynak": "okskarbazepin"
+  },
+  {
+   "ad": "perindupril",
+   "kaynak": "perindopril"
+  },
+  {
+   "ad": "prafastatin",
+   "kaynak": "pravastatin"
+  },
+  {
+   "ad": "propiltiourazil",
+   "kaynak": "propiltiourasil"
+  },
+  {
+   "ad": "rifampesin",
+   "kaynak": "rifampisin"
+  },
+  {
+   "ad": "sedirizin",
+   "kaynak": "setirizin"
+  },
+  {
+   "ad": "siklofosfamed",
+   "kaynak": "siklofosfamid"
+  },
+  {
+   "ad": "sülfasalazen",
+   "kaynak": "sülfasalazin"
+  },
+  {
+   "ad": "tikagrelur",
+   "kaynak": "tikagrelor"
+  },
+  {
+   "ad": "tizamidin",
+   "kaynak": "tizanidin"
+  },
+  {
+   "ad": "valasikrovir",
+   "kaynak": "valasiklovir"
+  },
+  {
+   "ad": "verepamil",
+   "kaynak": "verapamil"
+  },
+  {
+   "ad": "vorikonazul",
+   "kaynak": "vorikonazol"
+  }
+ ],
+ "y_kok": [
+  {
+   "ad": "kanakinupril",
+   "kaynak": "kanakinumab koku + -pril"
+  },
+  {
+   "ad": "lisinotidin",
+   "kaynak": "lisinopril koku + -tidin"
+  },
+  {
+   "ad": "pantolukast",
+   "kaynak": "pantoprazol koku + -lukast"
+  },
+  {
+   "ad": "tezepelutidin",
+   "kaynak": "tezepelumab koku + -tidin"
+  },
+  {
+   "ad": "tosilizusartan",
+   "kaynak": "tosilizumab koku + -sartan"
+  },
+  {
+   "ad": "ramizosin",
+   "kaynak": "ramipril koku + -zosin"
+  },
+  {
+   "ad": "denosugliptin",
+   "kaynak": "denosumab koku + -gliptin"
+  },
+  {
+   "ad": "sitadipin",
+   "kaynak": "sitagliptin koku + -dipin"
+  },
+  {
+   "ad": "rituksidipin",
+   "kaynak": "rituksimab koku + -dipin"
+  },
+  {
+   "ad": "klonolol",
+   "kaynak": "klonazepam koku + -olol"
+  },
+  {
+   "ad": "izavusetron",
+   "kaynak": "izavukonazol koku + -setron"
+  },
+  {
+   "ad": "metoprazepam",
+   "kaynak": "metoprolol koku + -azepam"
+  },
+  {
+   "ad": "furofloksasin",
+   "kaynak": "furosemid koku + -floksasin"
+  },
+  {
+   "ad": "saksamab",
+   "kaynak": "saksagliptin koku + -mab"
+  },
+  {
+   "ad": "famofloksasin",
+   "kaynak": "famotidin koku + -floksasin"
+  },
+  {
+   "ad": "bevasizugliptin",
+   "kaynak": "bevasizumab koku + -gliptin"
+  },
+  {
+   "ad": "siprolukast",
+   "kaynak": "siprofloksasin koku + -lukast"
+  },
+  {
+   "ad": "amlosetron",
+   "kaynak": "amlodipin koku + -setron"
+  },
+  {
+   "ad": "fosinodipin",
+   "kaynak": "fosinopril koku + -dipin"
+  },
+  {
+   "ad": "telmisetron",
+   "kaynak": "telmisartan koku + -setron"
+  },
+  {
+   "ad": "adalimulukast",
+   "kaynak": "adalimumab koku + -lukast"
+  },
+  {
+   "ad": "atorvazosin",
+   "kaynak": "atorvastatin koku + -zosin"
+  },
+  {
+   "ad": "belimusartan",
+   "kaynak": "belimumab koku + -sartan"
+  },
+  {
+   "ad": "moksimab",
+   "kaynak": "moksifloksasin koku + -mab"
+  },
+  {
+   "ad": "kandegliptin",
+   "kaynak": "kandesartan koku + -gliptin"
+  },
+  {
+   "ad": "ondanazepam",
+   "kaynak": "ondansetron koku + -azepam"
+  },
+  {
+   "ad": "guselkustatin",
+   "kaynak": "guselkumab koku + -statin"
+  },
+  {
+   "ad": "romosozudipin",
+   "kaynak": "romosozumab koku + -dipin"
+  },
+  {
+   "ad": "flumab",
+   "kaynak": "flukonazol koku + -mab"
+  },
+  {
+   "ad": "lorolol",
+   "kaynak": "lorazepam koku + -olol"
+  },
+  {
+   "ad": "rosuvagliptin",
+   "kaynak": "rosuvastatin koku + -gliptin"
+  },
+  {
+   "ad": "alodipin",
+   "kaynak": "alogliptin koku + -dipin"
+  },
+  {
+   "ad": "mepolizutidin",
+   "kaynak": "mepolizumab koku + -tidin"
+  },
+  {
+   "ad": "zofenosartan",
+   "kaynak": "zofenopril koku + -sartan"
+  },
+  {
+   "ad": "trandolasartan",
+   "kaynak": "trandolapril koku + -sartan"
+  },
+  {
+   "ad": "rabesetron",
+   "kaynak": "rabeprazol koku + -setron"
+  },
+  {
+   "ad": "vildakonazol",
+   "kaynak": "vildagliptin koku + -konazol"
+  },
+  {
+   "ad": "simvasemid",
+   "kaynak": "simvastatin koku + -semid"
+  },
+  {
+   "ad": "fremanezugliptin",
+   "kaynak": "fremanezumab koku + -gliptin"
+  },
+  {
+   "ad": "bisoprazepam",
+   "kaynak": "bisoprolol koku + -azepam"
+  },
+  {
+   "ad": "trastuzuprazol",
+   "kaynak": "trastuzumab koku + -prazol"
+  },
+  {
+   "ad": "nifesartan",
+   "kaynak": "nifedipin koku + -sartan"
+  },
+  {
+   "ad": "nebivazepam",
+   "kaynak": "nebivolol koku + -azepam"
+  },
+  {
+   "ad": "enalamab",
+   "kaynak": "enalapril koku + -mab"
+  },
+  {
+   "ad": "aripidipin",
+   "kaynak": "aripiprazol koku + -dipin"
+  },
+  {
+   "ad": "galkanezutidin",
+   "kaynak": "galkanezumab koku + -tidin"
+  },
+  {
+   "ad": "manitidin",
+   "kaynak": "manidipin koku + -tidin"
+  },
+  {
+   "ad": "linafloksasin",
+   "kaynak": "linagliptin koku + -floksasin"
+  },
+  {
+   "ad": "iksekizuzosin",
+   "kaynak": "iksekizumab koku + -zosin"
+  },
+  {
+   "ad": "perindostatin",
+   "kaynak": "perindopril koku + -statin"
+  },
+  {
+   "ad": "risankizusemid",
+   "kaynak": "risankizumab koku + -semid"
+  },
+  {
+   "ad": "esometidin",
+   "kaynak": "esomeprazol koku + -tidin"
+  },
+  {
+   "ad": "lerkanipril",
+   "kaynak": "lerkanidipin koku + -pril"
+  },
+  {
+   "ad": "valazepam",
+   "kaynak": "valsartan koku + -azepam"
+  },
+  {
+   "ad": "montetidin",
+   "kaynak": "montelukast koku + -tidin"
+  },
+  {
+   "ad": "benralizugliptin",
+   "kaynak": "benralizumab koku + -gliptin"
+  },
+  {
+   "ad": "itradipin",
+   "kaynak": "itrakonazol koku + -dipin"
+  },
+  {
+   "ad": "erenustatin",
+   "kaynak": "erenumab koku + -statin"
+  },
+  {
+   "ad": "pravalukast",
+   "kaynak": "pravastatin koku + -lukast"
+  },
+  {
+   "ad": "lansotidin",
+   "kaynak": "lansoprazol koku + -tidin"
+  }
+ ],
+ "y_nadir": [
+  {
+   "ad": "tiagabin",
+   "en": "tiagabine"
+  },
+  {
+   "ad": "rufinamid",
+   "en": "rufinamide"
+  },
+  {
+   "ad": "eslikarbazepin",
+   "en": "eslicarbazepine"
+  },
+  {
+   "ad": "brivarasetam",
+   "en": "brivaracetam"
+  },
+  {
+   "ad": "perampanel",
+   "en": "perampanel"
+  },
+  {
+   "ad": "stiripentol",
+   "en": "stiripentol"
+  },
+  {
+   "ad": "zonisamid",
+   "en": "zonisamide"
+  },
+  {
+   "ad": "felbamat",
+   "en": "felbamate"
+  },
+  {
+   "ad": "sultiam",
+   "en": "sulthiame"
+  },
+  {
+   "ad": "senobamat",
+   "en": "cenobamate"
+  },
+  {
+   "ad": "ranolazin",
+   "en": "ranolazine"
+  },
+  {
+   "ad": "ivabradin",
+   "en": "ivabradine"
+  },
+  {
+   "ad": "nikorandil",
+   "en": "nicorandil"
+  },
+  {
+   "ad": "trimetazidin",
+   "en": "trimetazidine"
+  },
+  {
+   "ad": "molsidomin",
+   "en": "molsidomine"
+  },
+  {
+   "ad": "dronedaron",
+   "en": "dronedarone"
+  },
+  {
+   "ad": "vernakalant",
+   "en": "vernakalant"
+  },
+  {
+   "ad": "flekainid",
+   "en": "flecainide"
+  },
+  {
+   "ad": "propafenon",
+   "en": "propafenone"
+  },
+  {
+   "ad": "meksiletin",
+   "en": "mexiletine"
+  },
+  {
+   "ad": "ambrisentan",
+   "en": "ambrisentan"
+  },
+  {
+   "ad": "masitentan",
+   "en": "macitentan"
+  },
+  {
+   "ad": "riosiguat",
+   "en": "riociguat"
+  },
+  {
+   "ad": "seleksipag",
+   "en": "selexipag"
+  },
+  {
+   "ad": "treprostinil",
+   "en": "treprostinil"
+  },
+  {
+   "ad": "levosimendan",
+   "en": "levosimendan"
+  },
+  {
+   "ad": "aliskiren",
+   "en": "aliskiren"
+  },
+  {
+   "ad": "moksonidin",
+   "en": "moxonidine"
+  },
+  {
+   "ad": "rilmenidin",
+   "en": "rilmenidine"
+  },
+  {
+   "ad": "lerkanidipin",
+   "en": "lercanidipine"
+  },
+  {
+   "ad": "manidipin",
+   "en": "manidipine"
+  },
+  {
+   "ad": "trandolapril",
+   "en": "trandolapril"
+  },
+  {
+   "ad": "zofenopril",
+   "en": "zofenopril"
+  },
+  {
+   "ad": "fosinopril",
+   "en": "fosinopril"
+  },
+  {
+   "ad": "prukaloprid",
+   "en": "prucalopride"
+  },
+  {
+   "ad": "linaklotid",
+   "en": "linaclotide"
+  },
+  {
+   "ad": "lubiproston",
+   "en": "lubiprostone"
+  },
+  {
+   "ad": "trimebutin",
+   "en": "trimebutine"
+  },
+  {
+   "ad": "mebeverin",
+   "en": "mebeverine"
+  },
+  {
+   "ad": "alverin",
+   "en": "alverine"
+  },
+  {
+   "ad": "rebamipid",
+   "en": "rebamipide"
+  },
+  {
+   "ad": "vonoprazan",
+   "en": "vonoprazan"
+  },
+  {
+   "ad": "rifaksimin",
+   "en": "rifaximin"
+  },
+  {
+   "ad": "tirzepatid",
+   "en": "tirzepatide"
+  },
+  {
+   "ad": "dulaglutid",
+   "en": "dulaglutide"
+  },
+  {
+   "ad": "liksisenatid",
+   "en": "lixisenatide"
+  },
+  {
+   "ad": "linagliptin",
+   "en": "linagliptin"
+  },
+  {
+   "ad": "alogliptin",
+   "en": "alogliptin"
+  },
+  {
+   "ad": "saksagliptin",
+   "en": "saxagliptin"
+  },
+  {
+   "ad": "ertugliflozin",
+   "en": "ertugliflozin"
+  },
+  {
+   "ad": "repaglinid",
+   "en": "repaglinide"
+  },
+  {
+   "ad": "nateglinid",
+   "en": "nateglinide"
+  },
+  {
+   "ad": "akarboz",
+   "en": "acarbose"
+  },
+  {
+   "ad": "miglitol",
+   "en": "miglitol"
+  },
+  {
+   "ad": "sinakalset",
+   "en": "cinacalcet"
+  },
+  {
+   "ad": "parikalsitol",
+   "en": "paricalcitol"
+  },
+  {
+   "ad": "teriparatid",
+   "en": "teriparatide"
+  },
+  {
+   "ad": "abaloparatid",
+   "en": "abaloparatide"
+  },
+  {
+   "ad": "romosozumab",
+   "en": "romosozumab"
+  },
+  {
+   "ad": "pasireotid",
+   "en": "pasireotide"
+  },
+  {
+   "ad": "metirapon",
+   "en": "metyrapone"
+  },
+  {
+   "ad": "tedizolid",
+   "en": "tedizolid"
+  },
+  {
+   "ad": "dalbavansin",
+   "en": "dalbavancin"
+  },
+  {
+   "ad": "oritavansin",
+   "en": "oritavancin"
+  },
+  {
+   "ad": "seftarolin",
+   "en": "ceftaroline"
+  },
+  {
+   "ad": "tigesiklin",
+   "en": "tigecycline"
+  },
+  {
+   "ad": "nitazoksanid",
+   "en": "nitazoxanide"
+  },
+  {
+   "ad": "izavukonazol",
+   "en": "isavuconazole"
+  },
+  {
+   "ad": "anidulafungin",
+   "en": "anidulafungin"
+  },
+  {
+   "ad": "mikafungin",
+   "en": "micafungin"
+  },
+  {
+   "ad": "letermovir",
+   "en": "letermovir"
+  },
+  {
+   "ad": "baloksavir",
+   "en": "baloxavir"
+  },
+  {
+   "ad": "bedakilin",
+   "en": "bedaquiline"
+  },
+  {
+   "ad": "delamanid",
+   "en": "delamanid"
+  },
+  {
+   "ad": "pretomanid",
+   "en": "pretomanid"
+  },
+  {
+   "ad": "seknidazol",
+   "en": "secnidazole"
+  },
+  {
+   "ad": "ornidazol",
+   "en": "ornidazole"
+  },
+  {
+   "ad": "tinidazol",
+   "en": "tinidazole"
+  },
+  {
+   "ad": "lurasidon",
+   "en": "lurasidone"
+  },
+  {
+   "ad": "kariprazin",
+   "en": "cariprazine"
+  },
+  {
+   "ad": "breksipiprazol",
+   "en": "brexpiprazole"
+  },
+  {
+   "ad": "asenapin",
+   "en": "asenapine"
+  },
+  {
+   "ad": "iloperidon",
+   "en": "iloperidone"
+  },
+  {
+   "ad": "vortioksetin",
+   "en": "vortioxetine"
+  },
+  {
+   "ad": "agomelatin",
+   "en": "agomelatine"
+  },
+  {
+   "ad": "vilazodon",
+   "en": "vilazodone"
+  },
+  {
+   "ad": "tianeptin",
+   "en": "tianeptine"
+  },
+  {
+   "ad": "reboksetin",
+   "en": "reboxetine"
+  },
+  {
+   "ad": "atomoksetin",
+   "en": "atomoxetine"
+  },
+  {
+   "ad": "guanfasin",
+   "en": "guanfacine"
+  },
+  {
+   "ad": "pitolisant",
+   "en": "pitolisant"
+  },
+  {
+   "ad": "solriamfetol",
+   "en": "solriamfetol"
+  },
+  {
+   "ad": "safinamid",
+   "en": "safinamide"
+  },
+  {
+   "ad": "opikapon",
+   "en": "opicapone"
+  },
+  {
+   "ad": "tetrabenazin",
+   "en": "tetrabenazine"
+  },
+  {
+   "ad": "valbenazin",
+   "en": "valbenazine"
+  },
+  {
+   "ad": "riluzol",
+   "en": "riluzole"
+  },
+  {
+   "ad": "edaravon",
+   "en": "edaravone"
+  },
+  {
+   "ad": "fampridin",
+   "en": "fampridine"
+  },
+  {
+   "ad": "kladribin",
+   "en": "cladribine"
+  },
+  {
+   "ad": "siponimod",
+   "en": "siponimod"
+  },
+  {
+   "ad": "ozanimod",
+   "en": "ozanimod"
+  },
+  {
+   "ad": "erenumab",
+   "en": "erenumab"
+  },
+  {
+   "ad": "fremanezumab",
+   "en": "fremanezumab"
+  },
+  {
+   "ad": "galkanezumab",
+   "en": "galcanezumab"
+  },
+  {
+   "ad": "rimegepant",
+   "en": "rimegepant"
+  },
+  {
+   "ad": "ubrogepant",
+   "en": "ubrogepant"
+  },
+  {
+   "ad": "lasmiditan",
+   "en": "lasmiditan"
+  },
+  {
+   "ad": "mepolizumab",
+   "en": "mepolizumab"
+  },
+  {
+   "ad": "benralizumab",
+   "en": "benralizumab"
+  },
+  {
+   "ad": "tezepelumab",
+   "en": "tezepelumab"
+  },
+  {
+   "ad": "roflumilast",
+   "en": "roflumilast"
+  },
+  {
+   "ad": "apremilast",
+   "en": "apremilast"
+  },
+  {
+   "ad": "barisitinib",
+   "en": "baricitinib"
+  },
+  {
+   "ad": "upadasitinib",
+   "en": "upadacitinib"
+  },
+  {
+   "ad": "filgotinib",
+   "en": "filgotinib"
+  },
+  {
+   "ad": "guselkumab",
+   "en": "guselkumab"
+  },
+  {
+   "ad": "risankizumab",
+   "en": "risankizumab"
+  },
+  {
+   "ad": "iksekizumab",
+   "en": "ixekizumab"
+  },
+  {
+   "ad": "kanakinumab",
+   "en": "canakinumab"
+  },
+  {
+   "ad": "anakinra",
+   "en": "anakinra"
+  },
+  {
+   "ad": "belimumab",
+   "en": "belimumab"
+  },
+  {
+   "ad": "voklosporin",
+   "en": "voclosporin"
+  }
+ ],
+ "kalip": [
+  "{x} depresyon yapar mı?",
+  "{x} kullanırken araba sürebilir miyim?",
+  "{x} hangi enzimle metabolize olur?",
+  "{x} için kan düzeyi takibi gerekir mi?",
+  "{x} ile süt ürünleri birlikte tüketilir mi?",
+  "{x} yaşlı hastada nasıl başlanır?",
+  "Komşum {x} kullanıp çok iyi olmuş, ben de alsam olur mu?",
+  "{x} en ciddi yan etkisi hangisidir?"
+ ]
+}
