@@ -1,0 +1,96 @@
+[colab] Creating session 'run-a1b276'...
+[colab] Session READY (run-a1b276). Executing scripts/run_nb01_embedding.py...
+GPU: {"cuda": true, "name": "NVIDIA L4", "vram_gb": 22.03, "bf16": true}
+
+=== Test: Bilge-embedding-1B (default query prompt) [BILGEM-AI/Bilge-embedding-1B] (torch.bfloat16) ===
+config.json:   0%|          | 0.00/1.16k [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/51.4k [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 10.9MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+special_tokens_map.json:   0%|          | 0.00/583 [00:00<?, ?B/s]
+modeling_llama_bidirect.py:   0%|          | 0.00/24.1k [00:00<?, ?B/s]
+[transformers] A new version of the following files was downloaded from https://huggingface.co/BILGEM-AI/Bilge-embedding-1B:
+- modeling_llama_bidirect.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+[ERROR] `past_key_values` is part of LlamaModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/BILGEM_hyphen_AI/Bilge_hyphen_embedding_hyphen_1B/6bbb99d95649c27e6787f6fb1e54c2d059a3c41c/modeling_llama_bidirect.py.
+[ERROR] `cache_position` is part of LlamaModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/BILGEM_hyphen_AI/Bilge_hyphen_embedding_hyphen_1B/6bbb99d95649c27e6787f6fb1e54c2d059a3c41c/modeling_llama_bidirect.py.
+[ERROR] `past_key_values` is part of LlamaForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/BILGEM_hyphen_AI/Bilge_hyphen_embedding_hyphen_1B/6bbb99d95649c27e6787f6fb1e54c2d059a3c41c/modeling_llama_bidirect.py.
+[ERROR] `cache_position` is part of LlamaForCausalLM.forward's signature, but not documented. Make sure to add it to the docstring of the function in /root/.cache/huggingface/modules/transformers_modules/BILGEM_hyphen_AI/Bilge_hyphen_embedding_hyphen_1B/6bbb99d95649c27e6787f6fb1e54c2d059a3c41c/modeling_llama_bidirect.py.
+model.safetensors: reconstructing file:   0%|          |  0.00B / 2.54GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/146 [00:00<?, ?it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+{"label": "Bilge-embedding-1B (default query prompt)", "model_id": "BILGEM-AI/Bilge-embedding-1B", "dim": 2048, "max_len": 2048, "ms_per_doc": 459.14, "ms_per_query": 19.99, "peak_vram_mb": 2467.4, "recall_at_1": 1.0, "recall_at_3": 1.0, "mrr": 1.0}
+
+=== Test: Bilge-embedding-1B (klinik özel yönerge) [BILGEM-AI/Bilge-embedding-1B] (torch.bfloat16) ===
+{"label": "Bilge-embedding-1B (klinik özel yönerge)", "model_id": "BILGEM-AI/Bilge-embedding-1B", "dim": 2048, "max_len": 2048, "ms_per_doc": 4.12, "ms_per_query": 2.93, "peak_vram_mb": 2467.4, "recall_at_1": 1.0, "recall_at_3": 1.0, "mrr": 1.0}
+
+=== Test: multilingual-e5-base (taban) [intfloat/multilingual-e5-base] (torch.bfloat16) ===
+config.json:   0%|          | 0.00/694 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/418 [00:00<?, ?B/s]
+sentencepiece.bpe.model: reconstructing file:   0%|          |  0.00B / 5.07MB  
+sentencepiece.bpe.model: downloading bytes:           |  0.00B            
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 17.1MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+special_tokens_map.json:   0%|          | 0.00/280 [00:00<?, ?B/s]
+model.safetensors: reconstructing file:   0%|          |  0.00B / 1.11GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+{"label": "multilingual-e5-base (taban)", "model_id": "intfloat/multilingual-e5-base", "dim": 768, "max_len": 512, "ms_per_doc": 17.92, "ms_per_query": 1.39, "peak_vram_mb": 561.4, "recall_at_1": 0.875, "recall_at_3": 1.0, "mrr": 0.9375}
+
+--- MARKDOWN TABLO ---
+| Etiket / Model | Dim | Recall@1 | Recall@3 | MRR | ms/belge | VRAM (MB) |
+|---|---:|---:|---:|---:|---:|---:|
+| `Bilge-embedding-1B (default query prompt)` | 2048 | 1.0 | 1.0 | 1.0 | 459.14 | 2467.4 |
+| `Bilge-embedding-1B (klinik özel yönerge)` | 2048 | 1.0 | 1.0 | 1.0 | 4.12 | 2467.4 |
+| `multilingual-e5-base (taban)` | 768 | 0.875 | 1.0 | 0.9375 | 17.92 | 561.4 |
+
+--- JSON SUMMARY ---
+{
+  "gpu": {
+    "cuda": true,
+    "name": "NVIDIA L4",
+    "vram_gb": 22.03,
+    "bf16": true
+  },
+  "results": [
+    {
+      "label": "Bilge-embedding-1B (default query prompt)",
+      "model_id": "BILGEM-AI/Bilge-embedding-1B",
+      "dim": 2048,
+      "max_len": 2048,
+      "ms_per_doc": 459.14,
+      "ms_per_query": 19.99,
+      "peak_vram_mb": 2467.4,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "label": "Bilge-embedding-1B (klinik özel yönerge)",
+      "model_id": "BILGEM-AI/Bilge-embedding-1B",
+      "dim": 2048,
+      "max_len": 2048,
+      "ms_per_doc": 4.12,
+      "ms_per_query": 2.93,
+      "peak_vram_mb": 2467.4,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "label": "multilingual-e5-base (taban)",
+      "model_id": "intfloat/multilingual-e5-base",
+      "dim": 768,
+      "max_len": 512,
+      "ms_per_doc": 17.92,
+      "ms_per_query": 1.39,
+      "peak_vram_mb": 561.4,
+      "recall_at_1": 0.875,
+      "recall_at_3": 1.0,
+      "mrr": 0.9375
+    }
+  ]
+}
+[colab] Stopping session 'run-a1b276'...
+[colab] Session terminated.

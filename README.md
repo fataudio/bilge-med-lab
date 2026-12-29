@@ -4,16 +4,27 @@ TÜBİTAK BİLGEM’in açık yayımladığı Türkçe **BİLGE** modellerini t�
 
 > Araştırma amaçlıdır. Çıktıları hiçbir hekim değerlendirmedi; hasta için kullanılmamalıdır.
 
-## Ne bulduk?
+**Yöntemin tamamı, 13 deney:** [PDF](docs/Yontem.pdf) · [Markdown](docs/YONTEM.md)
 
-| Deney | Sonuç |
-|---|---|
-| Tıbbi arama, 500 soru | BİLGE 1B doğru metni 483 soruda (%96,6) ilk sıraya koydu; E5 Large 469, BGE-M3 457 |
-| Klinik metin işleme | BİLGE 9B, kişisel bilgi etiketlemede 15/21 yaptı; Qwen3 8B 21/21 |
-| Ek tıp eğitimi | Hesap 2/12’den 8/12’ye çıktı, ilaç çıkarma 5/5’ten 2/5’e düştü |
-| “Bilmiyorum” eğitimi | Uydurma isimleri fark etme %0’dan %79’a çıktı; gerçek isimlerin %12’si de yanlışlıkla reddedildi |
+## Deneyler ve sonuçlar
 
-## “Bilmiyorum” deneyi
+| No | Deney | Sonuç |
+|---:|---|---|
+| 1 | Küçük arama denemesi, 8 soru | BİLGE 8, E5 Base 7, BM25 7 doğru belgeyi ilk sıraya koydu |
+| 2 | Büyük arama testi, 500 soru | BİLGE 1B 483 (%96,6), E5 Large 469, E5 Base 463, BGE-M3 457 |
+| 3 | Arama modeline ek eğitim | 479’dan 481’e; fark anlamlı değil |
+| 4 | Metni parçalara bölme | BİLGE, Qwen3’ten %38,9 daha az parça kullandı |
+| 5 | Klinik metin işleme | Gizleme etiketi: BİLGE 9B 15/21, Qwen3 8B 21/21 |
+| 6 | Ek tıp eğitimi | Hesap 2/12’den 8/12’ye çıktı, ilaç çıkarma 5/5’ten 2/5’e düştü |
+| 7 | Tıbbi çeviri, 12 cümle | Bütün sayılar korundu, bir niteleme kayboldu |
+| 8 | Klinik özet ve hasta iletişimi | Eğitilen BİLGE 36 kritik bilginin 32’sini korudu, ama bir ilacı ve dozu değiştirdi |
+| 9 | Hasta dili ve ilaç çıkarma | Yazım hatası branş seçimini bozmadı (%77,5 ve %77,0); 140 notun 138’i kusursuz |
+| 10 | Hata taraması, üç model | BİLGE 200 uydurma ismin hiçbirini fark etmedi; diğer iki model de çoğunu kaçırdı |
+| 11 | “Bilmiyorum” eğitimi, ilk tur | 200 uydurma ismin 91–93’ü fark edildi |
+| 12 | “Bilmiyorum” eğitimi, ikinci tur | Uydurmayı fark etme %0’dan %79’a çıktı; gerçek isimlerin %12’si de reddedildi |
+| 13 | BİLGE’nin Türkçesi | Dergideki 262 cümle ve başlığın %95’i modelin çıktısıyla aynı; 34 düzeltme işaretli |
+
+## Ana deney: “bilmiyorum” demeyi öğretmek
 
 Modele var olmayan 324 tıbbi isim sorduk. Örneğin “Onuralp tekniği riskleri nelerdir?” sorusunda:
 
@@ -28,11 +39,9 @@ Modele var olmayan 324 tıbbi isim sorduk. Örneğin “Onuralp tekniği riskler
 
 İki model aynı yanlış ret oranına (%5) getirilince 28 puanlık fark 5 puana iniyor (%95 güven aralığı −3 ile +12). Kazancın çoğu daha iyi ayırt etmekten değil, daha kolay “bilmiyorum” demekten geliyor.
 
-**Yöntemin tamamı:** [PDF](docs/Yontem.pdf) · [Markdown](docs/YONTEM.md)
+## Sayıları kendin denetle
 
-### Sayıları kendin hesapla
-
-Ekran kartı gerekmez, MacBook’ta 2–3 dakika sürer. Kayıtlı model cevaplarından ana sonuçları yeniden hesaplar ve beklenen değerlerle karşılaştırır.
+Ekran kartı gerekmez, MacBook’ta 2–3 dakika sürer. Deney 1–12’nin ana sayılarını kayıtlardan okur ya da ham cevaplardan hesaplar ve beklenen değerlerle karşılaştırır.
 
 ```bash
 git clone https://github.com/fataudio/bilge-med-lab.git
@@ -46,7 +55,7 @@ python scripts/dogrula.py
 
 | Klasör | İçerik |
 |---|---|
-| `docs/` | “Bilmiyorum” deneyinin yöntemi |
+| `docs/` | Bütün deneylerin yöntemi |
 | `data/` | Yapay klinik örnekler; `bilmiyorum_v1` ve `bilmiyorum_v2` eğitim ve test soruları |
 | `scripts/` | Veri üretme, eğitim, puanlama ve istatistik betikleri |
 | `notebooks/` | Colab defterleri |

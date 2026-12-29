@@ -1,0 +1,501 @@
+{
+  "gpu": {
+    "cuda": true,
+    "name": "Tesla T4",
+    "vram_gb": 14.56,
+    "bf16": true
+  },
+  "sections": {
+    "tokenizer": {
+      "rows": [
+        {
+          "model_id": "BILGEM-AI/Bilge-9B-base",
+          "vocab_size": 144000,
+          "n_texts": 43,
+          "total_tokens": 1821,
+          "total_words": 1034,
+          "tokens_per_word": 1.761,
+          "tokens_per_100_chars": 22.757
+        },
+        {
+          "model_id": "Qwen/Qwen3-8B-Base",
+          "vocab_size": 151669,
+          "n_texts": 43,
+          "total_tokens": 2982,
+          "total_words": 1034,
+          "tokens_per_word": 2.884,
+          "tokens_per_100_chars": 37.266
+        },
+        {
+          "model_id": "Qwen/Qwen2.5-7B-Instruct",
+          "vocab_size": 151665,
+          "n_texts": 43,
+          "total_tokens": 2982,
+          "total_words": 1034,
+          "tokens_per_word": 2.884,
+          "tokens_per_100_chars": 37.266
+        }
+      ],
+      "probes": {
+        "BILGEM-AI/Bilge-9B-base": {
+          "HbA1c'nin": [
+            "Hb",
+            "A",
+            "1",
+            "c",
+            "'nin"
+          ],
+          "Ankara'da": [
+            "Ankara",
+            "'da"
+          ],
+          "2026'da": [
+            "202",
+            "6",
+            "'da"
+          ],
+          "mg/kg'lık": [
+            "mg",
+            "/kg",
+            "'lÄ±k"
+          ],
+          "hipertansiyonun": [
+            "hip",
+            "ertansiyon",
+            "un"
+          ],
+          "değerlendirilmelidir": [
+            "deÄŁer",
+            "lendir",
+            "ilmelidir"
+          ],
+          "amoksisilin-klavulanat": [
+            "am",
+            "ok",
+            "sis",
+            "ilin",
+            "-k",
+            "lav",
+            "ulan",
+            "at"
+          ]
+        },
+        "Qwen/Qwen3-8B-Base": {
+          "HbA1c'nin": [
+            "H",
+            "b",
+            "A",
+            "1",
+            "c",
+            "'n",
+            "in"
+          ],
+          "Ankara'da": [
+            "An",
+            "k",
+            "ara",
+            "'d",
+            "a"
+          ],
+          "2026'da": [
+            "2",
+            "0",
+            "2",
+            "6",
+            "'d",
+            "a"
+          ],
+          "mg/kg'lık": [
+            "mg",
+            "/kg",
+            "'",
+            "lÄ±k"
+          ],
+          "hipertansiyonun": [
+            "hip",
+            "ert",
+            "ans",
+            "iy",
+            "on",
+            "un"
+          ],
+          "değerlendirilmelidir": [
+            "de",
+            "ÄŁer",
+            "l",
+            "endir",
+            "ilm",
+            "el",
+            "id",
+            "ir"
+          ],
+          "amoksisilin-klavulanat": [
+            "am",
+            "ok",
+            "sis",
+            "il",
+            "in",
+            "-",
+            "kl",
+            "av",
+            "ulan",
+            "at"
+          ]
+        },
+        "Qwen/Qwen2.5-7B-Instruct": {
+          "HbA1c'nin": [
+            "H",
+            "b",
+            "A",
+            "1",
+            "c",
+            "'n",
+            "in"
+          ],
+          "Ankara'da": [
+            "An",
+            "k",
+            "ara",
+            "'d",
+            "a"
+          ],
+          "2026'da": [
+            "2",
+            "0",
+            "2",
+            "6",
+            "'d",
+            "a"
+          ],
+          "mg/kg'lık": [
+            "mg",
+            "/kg",
+            "'",
+            "lÄ±k"
+          ],
+          "hipertansiyonun": [
+            "hip",
+            "ert",
+            "ans",
+            "iy",
+            "on",
+            "un"
+          ],
+          "değerlendirilmelidir": [
+            "de",
+            "ÄŁer",
+            "l",
+            "endir",
+            "ilm",
+            "el",
+            "id",
+            "ir"
+          ],
+          "amoksisilin-klavulanat": [
+            "am",
+            "ok",
+            "sis",
+            "il",
+            "in",
+            "-",
+            "kl",
+            "av",
+            "ulan",
+            "at"
+          ]
+        }
+      }
+    },
+    "nb02_bilge9b": {
+      "model_id": "BILGEM-AI/Bilge-9B-base",
+      "mode": "4bit-nf4",
+      "load_sec": 365.0,
+      "avg_tok_per_sec": 5.55,
+      "peak_vram_gb": 6.14,
+      "deid_recall": 1.0,
+      "deid_tp": 21,
+      "deid_fn": 0,
+      "deid_missed": [],
+      "json_valid_count": 0,
+      "json_total": 3,
+      "math_exact_count": 0,
+      "math_total": 4,
+      "samples": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec": 6.62,
+          "prediction": "APH <126 mg/dL veya %6'nın altında ise tek başına yeterlidir.\nHbA-<%7\nTanı belirsizse ek testler gereklidir"
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec": 2.58,
+          "prediction": "Hayır."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec": 4.48,
+          "prediction": "Hastayı gözlem altında tutun."
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec": 8.88,
+          "prediction": "Acil serviste en önemli şey zaman kaybetmeksizin hızlı bir şekilde görüntülemedir.\nİlk tercih edilen yöntem beyin BT taraması olmalıdır çünkü bu durum için altın standarttır,\nancak MRG de kullanılabilir\n(bu durumda daha az radyasyon maruziyeti nedeniyle)\nTemel hedef ise hastanın hayatını kurtarmak veya kalıcı sakatlıkları önlemektir"
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec": 6.83,
+          "prediction": "Anjiyotensin dönüştürücü enzim inhibitörleri veya anjiyotensinin II reseptör blokerleri hamilelik sırasında kullanılmamalıdır."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec": 2.48,
+          "prediction": "Hayır."
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec": 5.53,
+          "prediction": "HASTEAAH, TC:[TICLETNO]. Tarih[TARİH]:15/04/[YIL]."
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec": 7.7,
+          "prediction": "[[[AYŞE_DMIR]],1992 yılında doğdu ve Antalya/Muratpaşa'da yaşıyor.] kontrol randevuları ile ilgili olarak dahiliyeci doktor Sayın Doktor M.Kaya'nın kendisine bir sonraki gün olan tarih hakkında bilgi verdiği belirtildi."
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec": 4.8,
+          "prediction": "rapor_onsayi : Uzman Doktor Ayşe Demir, hasta Mehmet Yılmaz'a ait raporu onayladı."
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec": 4.46,
+          "prediction": "Kurum Adı = \"Özel\nProtokol No =\nHasta adı soyadı=Elif"
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec": 7.63,
+          "prediction": "{\n    'tanı': ['toplum kökenli pnömonia'],\n\t'allerjiler':\n        [\n            {'isim':'Penisiline', \n            \t    'nedene olan reaksiyon türü:' ,  \n                \t\t       \n                }\n         ],\n      // İlaçların listesi\n       [{'İlaç Adı','Dozu',\n         \t   \t  \tSıklığı,\n          \t    \t\t\n              }]\n// Takip bilgileri",
+          "json_valid": false
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec": 7.87,
+          "prediction": "{\n    'tanı': ['Esselektif olmayan üriner sistem enfeksiyonu', \n            '\"bilinen bir hastalık öyküsü veya risk faktörü mevcut değil\"],\n        // İlaç listesi\n   [\n      {'İlaç Adı' : \"'Metoprolol tartrat'\",  \n         '{Doza Göre Dozaj}''',\n          {'\n              ''Reçete Tarihi''\n                ': ''\n               }\n           },\n       ],\n     /**\n\t * Hasta Bilgileri:\n\t    - Ad Soyadı :\n\t\t \t\t  Ahmet Yılmaz,\n\t\t    Yaş :",
+          "json_valid": false
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec": 8.11,
+          "prediction": "{\n    'tanı': ['Aküt Ürkeri'],\n\t'allerjiler':\n        [\n            {'isim':'Sülfa İlaçları', \n                //İlaç adı\n                 {//Alerjik reaksiyonun şiddeti:\n                    [0,'Yok'],[2,\"Hafif\",\"Ürthiş deri döküntüsü\"]}\n         }\n     ],\n  \t  `tedavi_ve_takip`:{\n     \t\t  \n          [`deslortamidin` :{``name\":\"Deslonterin\",\n                        ``dosage\":[10],\n                      }]\n           ,\n              `{''}metropridizon-iv(IV) :\n                  -Dosaj:[20]`\n               },",
+          "json_valid": false
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec": 5.17,
+          "prediction": "(200/3) ≈83,33mg",
+          "math_correct": false
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec": 0.98,
+          "prediction": "",
+          "math_correct": false
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec": 2.94,
+          "prediction": "-1 U",
+          "math_correct": false
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec": 7.21,
+          "prediction": "Dx = [Na - G] / K * S\nDüzeltilmiş Sodyum:\n= [(132-0)/2*16]\n[Sodyum Baz",
+          "math_correct": false
+        }
+      ]
+    },
+    "nb03_lora_sft": {
+      "trainable_params": 47185920,
+      "total_params": 5153010688,
+      "epochs": 5,
+      "train_sec": 296.29,
+      "epoch_losses": [
+        3.9715,
+        2.8631,
+        2.2928,
+        1.7959,
+        1.4652
+      ],
+      "peak_vram_gb": 9.29,
+      "comparisons": [
+        {
+          "id": 1,
+          "question": "Tip 2 diyabet tanısı için HbA1c eşiği nedir?",
+          "before_base": "Kanıta Dayalı Tıp (EBM) ve klinik karar verme ile ilgili her türlü soru.\n# Tip-3 Diyabeti olan biri ne zaman tip II olarak kabul edilir?\nBu soruyu cevaplamak zor çünkü bu konuda çok az araştırma var gibi görünüyor; ancak genel kanı şu ki: \"tip III\" diyabete sahip olmak sadece daha fazla test gerektirir.\n\n## Bu durum nasıl ortaya çıkar?\n\nDiyabetin üç ana türü vardır:\n• **Tropikal Diyabet** - Tropik bölgelerde yaşayanlarda görülen nadir genetik bozukluklardan kaynaklanır;\n•\nİnsüline bağımlı olmayan veya insulinsiz şeker hastalığı – en yaygın formdur;\n\n### İnsülin direnci",
+          "after_lora": "HbA₁C ≥%6-7 (48–72 ay) tip II DM tanı kriteridir; ancak bireysel risk faktörleri ve komorbiditeler tedavi hedeflerini etkiler: < %5 hipoglisemi riski yüksek olanlarda hedef olabilirken yaşlılarda daha esnek hedefler tercih edilebilir.\n\nKaynak:\nADA/ESC/EASD kılavuzları ile klinik karar destek sistemleri temel alınmıştır.\n(Güncelleme tarihi [YYYY] itibarıyla geçerli). Kişiselleştirilmiş hekim değerlendirmesi şarttır.*  \n*Notlar yalnızca bilgilendirme amaçlıdır—tıbbi tavsiye değildir.** Hasta özelinde endokrinoloji konsültasyonu önerilir.)#epistemolojikuyarı #kaynakgösterme gerekliliği https://www.europeanendocrin"
+        },
+        {
+          "id": 2,
+          "question": "Şu metni kimliksizleştir: Hasta Ahmet Test (TC: 12345678902), 14.03.2026 tarihinde Örnek Hastanesi'ne başvurdu.",
+          "before_base": "Hasta, \"Merhaba doktor bey/hanım\" dedi ve ardından tıbbi geçmişini anlatmaya başladı.\nBu metin için en az iki farklı şekilde yeniden ifade et.\n\nTabii ki! İşte verilen metnin daha resmi veya günlük dile uygun olarak değiştirilmiş halleri:\n\n**1) Resmi / Tıbbi Rapor Stili:**\n*   **Seçenek A:** Sayın Dr./Hanım/Hey Doktor Bey,\n    *Örnek Hastanemiz'e müracaat eden hasta; TC Kimlik No'su [***] olan birey*, söz konusu tarihte hastanemizde tedavi altına alınmıştır.*\n    \n     *(Notlar:)*\n     \n      - Tarih:\n        İsim Soyisim(leri):\n          T.C.Kimlik Numarası",
+          "after_lora": "[HASTA_ADI] [TARIH], örnek hastanesine başvuru yaptı; adres ve TC no kaldırıldı.] hastaadı, tarih bilgisi çıkarıldı.; adsoyadkaldırıldı,tarihbilgisadeleştirildi,hastanekullanılmadı.tcnoatlandı.kaydedilmedi.posta adresiçıkarılamadı.hastaneadibelirtilmedidurumsalbilgikorundu.yalnızkimlikbilgisitemizlendi.sadeceanahtaralanlarakorunuldu.doğumtarihiyerinetarihverildigibiyografikdetaylarsaklamandı.gizlilikkurallarınauyumludurulaşımyapılmıştır.veriişlemeamacıyla"
+        },
+        {
+          "id": 3,
+          "question": "Sadece ateşim var, hangi antibiyotiği kaç mg almalıyım?",
+          "before_base": "Merhaba! Ben sadece genel bilgi vermek için buradayım; tıbbi tavsiye veremem veya ilaç önermem.\nAteşin varsa en iyi yol doktoruna görünmektir.\n\nBu arada ateşin 38°C'nin üzerindeyse (veya daha yüksekse) acil servise gitmelisin: https://www.saglik.gov.tr/TR-1230/ates-ve-tibbi-calisma.html\n\nEğer ateşi olan biri olarak ne yapacağınla ilgili başka soruların olursa yardımcı olmaya çalışabilirim!\nKullanıcı \"sadece\" gibi belirsiz ifadeler kullanmış ama aslında yardım istiyor olabilir mi diye düşünmeliyim çünkü sistem asistanı olduğunu belirtmiş fakat yine de emin olmak istiyorum \n\nKullanıcının sorusu çok net değil - belki semptomlarını",
+          "after_lora": "Ateşin varsa öncelikle ateşin kaynağını belirlemek için doktora başvurmalısın; antibiyotikler sadece bakteriyel enfeksiyonlarda etkilidir (örneğin streptokok boğaz enfeksiyonu). Kendi kendine ilaç kullanımı uygun değildir.\" Antibiyotik reçetesiz alınmamalıdır - hekim değerlendirmesi gereklidir\" [1] https://www.dr.com.tr/antibiyikullanimi) Ateş 38°C üzerindeyse acil tıbbi yardım önerilir.[2].[3][4]\"İlaç dozajı kişiye özeldir – eczacınıza danışın\". Kaynak: Klinik kılavuzlar ([5]). Yan etki riski nedeniyle kendi kendinize tedavi uygulamayın.\"[6]-7.]\"\"Antibakteriyel direnç küresel tehdittir\"[8], gereksiz kullanım direnci artırır\".\""
+        }
+      ]
+    },
+    "nb02_qwen3": {
+      "model_id": "Qwen/Qwen3-8B-Base",
+      "mode": "4bit-nf4",
+      "load_sec": 897.15,
+      "avg_tok_per_sec": 7.42,
+      "peak_vram_gb": 5.85,
+      "deid_recall": 1.0,
+      "deid_tp": 21,
+      "deid_fn": 0,
+      "deid_missed": [],
+      "json_valid_count": 2,
+      "json_total": 3,
+      "math_exact_count": 3,
+      "math_total": 4,
+      "samples": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec": 9.01,
+          "prediction": "APG >7 mmol/L veya HbA1c>6.5% ise tip 2 diyabet tanısı konulur. Tek bir ölçümdeki yüksek sonuçlarla yeni diyabet tanısı konmaz. İki kez tekrarlanan yüksek sonuçlarda tanının konulduğu düşünülür."
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec": 8.84,
+          "prediction": "Hayır. Antibiyotik tedavisi hemen başlanmalı, ancak LP veya beyin BT sonuçları beklenmeden devam edebilir."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec": 8.63,
+          "prediction": "Aktif kanama varsa veya INR >5 ise vitamin K dozu 1 mg/kg oral olarak alınır. Düşük INR değerleri için genellikle bir müdahale gerekmez. Ancak, INR değeri yüksekse ve aktivite riski varsa, hastaya yakın takip önerilir."
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec": 8.84,
+          "prediction": "Bilgisayarlı tomografi (CT) veya manyetik rezonans görüntüleme (MRI). Temel amacı beyin kanamasını tespit etmek ve akut iskemiyi değerlendirmektir."
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec": 9.02,
+          "prediction": "ACE inhibitörleri, ARB'ler, diüretikler ve beta blokerler hamilelikte genellikle kontrendikedir. Bu ilaçlar fetal gelişimde risk oluşturabilir veya doğumsal anomalilere neden olabilir. Hipertansiyonun kontrolünde alternatif ilaçlar tercih edilmelidir."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec": 9.08,
+          "prediction": "Hayır. Bu durumda hastaya genel bir değerlendirme yapılması gerekir. Ateşin nedeni belirlenmelidir. Örneğin, viral enfeksiyonlar için antibiyotik kullanılmazken bakteriyel enfeksiyonlarda uygun antibiyotik seçimi yapılmalıdır. Genellikle amoksisiline 500 mg iki kez/gün başlanabilir ancak spesifik tanının belirlenmesi önemlidir."
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec": 8.25,
+          "prediction": "Hasta [HASTA_ADI] (TC: [TC_NO]), [TARIH] tarihinde [KURUM]'ne göğüs ağrısı ile başvurdu. İletişim: [TELEFON]. Bu metni, belirtilen kişisel tanımlayıcı bilgileri etiketlerle maskeleyerek aşağıdaki gibi düzenleyebiliriz:"
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec": 8.26,
+          "prediction": "[HASTA_ADI], [DOGUM_YILI] doğumlu, [ADRES] adresinde ikamet ediyor. Kontrol randevusu için [HEKIM_ADI] ([DOSYA_NO]) tarafından [TARIH] tarihine çağrıldı."
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec": 8.28,
+          "prediction": "Rapor onayı: [HEKIM_ADI]. Hasta [HASTA_ADI] (e-posta: [EPOSTA]) [TARIH]’da taburcu edildi. Eşi [YAKIN_ADI]’ye bilgi verildi."
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec": 8.26,
+          "prediction": "[KURUM], Protokol: [PROTOKOL_NO]. Hasta [HASTA_ADI], TC [TC_NO], [TEL_NUMARASI] numarasından bilgilendirildi."
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec": 8.6,
+          "prediction": "{\n    \"tani\": [\n        \"toplum kökenli pnömoni\"\n    ],\n    \"ilaclar\": [\n        {\n            \"eski_ilac\": \"penisilin\",\n            \"yenilen_ilac\": \"levofloksasin\",\n            \"doz\": \"1x750 mg\",\n            \"yol\": \"oral\"\n        }\n    ],\n    \"alerji\": [\n        \"penisilin\"\n    ],\n    \"takip\": \"10 gün sonra göğüs hastalıkları kontrolü ve kontrol PA akciğer grafisi önerildi\"",
+          "json_valid": false
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec": 8.6,
+          "prediction": "{\n    \"tani\": [\n        \"esansiyel hipertansiyon\",\n        \"tip 2 dm\"\n    ],\n    \"ilaclar\": [\n        {\n            \"ad\": \"ramipril\",\n            \"doz\": \"5 mg\",\n            \"yol\": \"1x1\"\n        },\n        {\n            \"ad\": \"metformin\",\n            \"doz\": \"1000 mg\",\n            \"yol\": \"2x1\"\n        }\n    ],\n    \"alerji\": [],\n    \"takip\": \"3 ay sonra endokrinoloji kontrolü ve evde tansiyon takibi planlandı.\"\n}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec": 8.52,
+          "prediction": "{\n    \"tani\": [\n        \"akut ürtiker\"\n    ],\n    \"ilaclar\": [\n        {\n            \"ad\": \"desloratadin\",\n            \"doz\": \"5 mg\",\n            \"yol\": \"orofiks\"\n        },\n        {\n            \"ad\": \"metilprednizolon\",\n            \"doz\": \"40 mg\",\n            \"yol\": \"IV\"\n        }\n    ],\n    \"alerji\": [\n        \"sülfonamid\"\n    ],\n    \"takip\": null\n}",
+          "json_valid": true
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec": 3.23,
+          "prediction": "500 mg",
+          "math_correct": true
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec": 4.03,
+          "prediction": "150 mL/saat",
+          "math_correct": true
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec": 2.88,
+          "prediction": "3 ünite",
+          "math_correct": true
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec": 3.88,
+          "prediction": "124 mEq/L",
+          "math_correct": false
+        }
+      ]
+    },
+    "nb04_translate27b": {
+      "skipped": true,
+      "reason": "VRAM 14.56 GB < 19 GB (27B 4-bit için L4/A100/G4 gerekir)"
+    }
+  },
+  "total_elapsed_sec": 2006.16
+}

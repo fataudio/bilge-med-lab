@@ -1,0 +1,17 @@
+﻿Dizin;Sorgu;Hedef;İlk sonuç;Hedef sırası;Aynı puanlı belge sayısı (hedef dahil);Hedef puanı;İlk sonuç puanı;Soru
+Başlık ve metin;q_01;doc_01;doc_01;1;1;10.6044;10.6044;Asemptomatik hastada diyabet tanısı için HbA1c eşiği nedir ve tekrar gerekir mi?
+Başlık ve metin;q_02;doc_02;doc_02;1;1;15.9473;15.9473;DKA'da potasyum 3.3'ün altındaysa insülin hemen başlanır mı?
+Başlık ve metin;q_03;doc_03;doc_03;1;1;6.0182;6.0182;İnme şüphesinde trombolizden önce neden kontrastsız BT çekilir?
+Başlık ve metin;q_04;doc_04;doc_04;1;1;10.4862;10.4862;Menenjit hastasında lomber ponksiyon gecikirse antibiyotik beklenmeli mi?
+Başlık ve metin;q_05;doc_05;doc_05;1;1;7.1722;7.1722;Gebe hastada ACE inhibitörü veya ARB kullanmak güvenli midir?
+Başlık ve metin;q_06;doc_06;doc_06;1;1;11.138;11.138;Kanaması olmayan warfarin hastasında INR 5 civarındaysa nasıl yönetilir?
+Başlık ve metin;q_07;doc_08;doc_08;1;1;9.4792;9.4792;Anafilakside hayat kurtarıcı ilk ilaç hangisidir ve nereden yapılır?
+Başlık ve metin;q_08;doc_09;doc_12;11;7;0.0;4.2475;Epikriz notları yapay zeka ile paylaşılmadan önce hangi yasa gereği maskelenmelidir?
+Yalnız metin;q_01;doc_01;doc_01;1;1;9.5891;9.5891;Asemptomatik hastada diyabet tanısı için HbA1c eşiği nedir ve tekrar gerekir mi?
+Yalnız metin;q_02;doc_02;doc_02;1;1;15.7168;15.7168;DKA'da potasyum 3.3'ün altındaysa insülin hemen başlanır mı?
+Yalnız metin;q_03;doc_03;doc_04;2;1;3.855;4.2997;İnme şüphesinde trombolizden önce neden kontrastsız BT çekilir?
+Yalnız metin;q_04;doc_04;doc_04;1;1;9.7529;9.7529;Menenjit hastasında lomber ponksiyon gecikirse antibiyotik beklenmeli mi?
+Yalnız metin;q_05;doc_05;doc_05;1;1;7.1961;7.1961;Gebe hastada ACE inhibitörü veya ARB kullanmak güvenli midir?
+Yalnız metin;q_06;doc_06;doc_06;1;1;9.6959;9.6959;Kanaması olmayan warfarin hastasında INR 5 civarındaysa nasıl yönetilir?
+Yalnız metin;q_07;doc_08;doc_08;1;1;9.938;9.938;Anafilakside hayat kurtarıcı ilk ilaç hangisidir ve nereden yapılır?
+Yalnız metin;q_08;doc_09;doc_02;10;8;0.0;2.2526;Epikriz notları yapay zeka ile paylaşılmadan önce hangi yasa gereği maskelenmelidir?
