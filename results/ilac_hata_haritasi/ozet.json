@@ -1,0 +1,60 @@
+{
+ "duz": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ },
+ "coklu": {
+  "not": 20,
+  "altin": 140,
+  "bulunan": 138,
+  "doz_dogru": 138,
+  "sik_dogru": 138,
+  "kusursuz_not": 18,
+  "atlanan": 2,
+  "uydurma": 1
+ },
+ "ondalik": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ },
+ "kesilen": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ },
+ "alerji": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ },
+ "yakini": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ },
+ "bozuk": {
+  "not": 20,
+  "altin": 60,
+  "bulunan": 60,
+  "doz_dogru": 60,
+  "sik_dogru": 60,
+  "kusursuz_not": 20
+ }
+}

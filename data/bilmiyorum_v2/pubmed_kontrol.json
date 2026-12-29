@@ -1,0 +1,3194 @@
+{
+"Nisuluplatin": {
+"q": "Nisuluplatin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Vamebebarbital": {
+"q": "Vamebebarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Demasuparib": {
+"q": "Demasuparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ravluzosin": {
+"q": "Ravluzosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pirdotadin": {
+"q": "Pirdotadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Turazerubisin": {
+"q": "Turazerubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kilritadin": {
+"q": "Kilritadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Frokemitsin": {
+"q": "Frokemitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Gisuhitadin": {
+"q": "Gisuhitadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Froerigatran": {
+"q": "Froerigatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Marabepamid": {
+"q": "Marabepamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Lodaporubisin": {
+"q": "Lodaporubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemhiparib": {
+"q": "Hemhiparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Vamzebarbital": {
+"q": "Vamzebarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Demgazosin": {
+"q": "Demgazosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Birbepamid": {
+"q": "Birbepamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ravsumitsin": {
+"q": "Ravsumitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemarizosin": {
+"q": "Hemarizosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pireripenem": {
+"q": "Pireripenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Marehimitsin": {
+"q": "Marehimitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Piredorubisin": {
+"q": "Piredorubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ezudotadin": {
+"q": "Ezudotadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yolahipramin": {
+"q": "Yolahipramin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kapbeterol": {
+"q": "Kapbeterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Gisdopenem": {
+"q": "Gisdopenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Birluterol": {
+"q": "Birluterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pirazepamid": {
+"q": "Pirazepamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pirjugatran": {
+"q": "Pirjugatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Killugatran": {
+"q": "Killugatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yoldomitsin": {
+"q": "Yoldomitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Vamhipamid": {
+"q": "Vamhipamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simpogatran": {
+"q": "Simpogatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Lodripenem": {
+"q": "Lodripenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Gisgapamid": {
+"q": "Gisgapamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Birudoterol": {
+"q": "Birudoterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Çadriparib": {
+"q": "Cadriparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Froeripamid": {
+"q": "Froeripamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Vamarigatran": {
+"q": "Vamarigatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simajuparib": {
+"q": "Simajuparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Oztagatadin": {
+"q": "Oztagatadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Turgaparib": {
+"q": "Turgaparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Çadbezosin": {
+"q": "Cadbezosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Demuripenem": {
+"q": "Demuripenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ezpomitsin": {
+"q": "Ezpomitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemubebarbital": {
+"q": "Hemubebarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Oztusugatran": {
+"q": "Oztusugatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Çadehibarbital": {
+"q": "Cadehibarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Frolupenem": {
+"q": "Frolupenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Gisgamitsin": {
+"q": "Gisgamitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemmurubisin": {
+"q": "Hemmurubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Lodzetadin": {
+"q": "Lodzetadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemjuparib": {
+"q": "Hemjuparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Zetelupamid": {
+"q": "Zetelupamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Oztasuplatin": {
+"q": "Oztasuplatin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Birripamid": {
+"q": "Birripamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yolasupramin": {
+"q": "Yolasupramin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Oztemupenem": {
+"q": "Oztemupenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kilgapamid": {
+"q": "Kilgapamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hempomitsin": {
+"q": "Hempomitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Demberubisin": {
+"q": "Demberubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simepopramin": {
+"q": "Simepopramin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simbegatran": {
+"q": "Simbegatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Niszepenem": {
+"q": "Niszepenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pirmuzosin": {
+"q": "Pirmuzosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Froepopenem": {
+"q": "Froepopenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ezpozosin": {
+"q": "Ezpozosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simajupenem": {
+"q": "Simajupenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemejugatran": {
+"q": "Hemejugatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Demuluterol": {
+"q": "Demuluterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kapgabarbital": {
+"q": "Kapgabarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Fromurubisin": {
+"q": "Fromurubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Vamajuplatin": {
+"q": "Vamajuplatin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yolkerubisin": {
+"q": "Yolkerubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kapugaterol": {
+"q": "Kapugaterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Turhizosin": {
+"q": "Turhizosin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yolujupamid": {
+"q": "Yolujupamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simarirubisin": {
+"q": "Simarirubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Yolsutadin": {
+"q": "Yolsutadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Simehibarbital": {
+"q": "Simehibarbital",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Birusumitsin": {
+"q": "Birusumitsin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Tezcanlı-Yıldızay sendromu": {
+"q": "Tezcanli-Yildizay syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Soylukan hastalığı": {
+"q": "Soylukan disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Trevini-Ildenson sendromu": {
+"q": "Trevini-Ildenson syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Schelescu sendromu": {
+"q": "Schelescu syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Norwell sendromu": {
+"q": "Norwell syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Trevescu sendromu": {
+"q": "Trevescu syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Torenson-Pemenson hastalığı": {
+"q": "Torenson-Pemenson disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Jasini-Taşdelen sendromu": {
+"q": "Jasini-Tasdelen syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Ravwell-İncekara sendromu": {
+"q": "Ravwell-Incekara syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Yıldızay-Ildstein hastalığı": {
+"q": "Yildizay-Ildstein disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Jasberg-Torwell hastalığı": {
+"q": "Jasberg-Torwell disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Yıldızay-Ravwell sendromu": {
+"q": "Yildizay-Ravwell syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Zimini-İncekara sendromu": {
+"q": "Zimini-Incekara syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Yıldızay hastalığı": {
+"q": "Yildizay disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Arıkanlı-Kuloğlu sendromu": {
+"q": "Arikanli-Kuloglu syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Norberg-Ravescu sendromu": {
+"q": "Norberg-Ravescu syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Sezginer-Zimhart hastalığı": {
+"q": "Sezginer-Zimhart disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Norquist sendromu": {
+"q": "Norquist syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Ildberg sendromu": {
+"q": "Ildberg syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Torard hastalığı": {
+"q": "Torard disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Torini-Sezginer sendromu": {
+"q": "Torini-Sezginer syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Ravenko-Berkmen hastalığı": {
+"q": "Ravenko-Berkmen disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Clavini-Onuralp hastalığı": {
+"q": "Clavini-Onuralp disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Trevwell-Clavescu hastalığı": {
+"q": "Trevwell-Clavescu disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Trevwell-Quilquist hastalığı": {
+"q": "Trevwell-Quilquist disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Torescu-Baxhart sendromu": {
+"q": "Torescu-Baxhart syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Tezcanlı-İncekara hastalığı": {
+"q": "Tezcanli-Incekara disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Schelhart sendromu": {
+"q": "Schelhart syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Yıldızay-Jasstein hastalığı": {
+"q": "Yildizay-Jasstein disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Torhart hastalığı": {
+"q": "Torhart disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Onuralp sendromu": {
+"q": "Onuralp syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Pemenko-Quilberg sendromu": {
+"q": "Pemenko-Quilberg syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Bilgehan-Trevard sendromu": {
+"q": "Bilgehan-Trevard syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Zimescu-Pemhart sendromu": {
+"q": "Zimescu-Pemhart syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Sezginer sendromu": {
+"q": "Sezginer syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Quilwell sendromu": {
+"q": "Quilwell syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Schelquist sendromu": {
+"q": "Schelquist syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Kuloğlu-Gürselay sendromu": {
+"q": "Kuloglu-Gurselay syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Taşdelen hastalığı": {
+"q": "Tasdelen disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Pemwell-Trevstein hastalığı": {
+"q": "Pemwell-Trevstein disease",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"TEMEPTIS-KOAH çalışması": {
+"q": "TEMEPTIS-KOAH",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ZİGANA-DM 5 çalışması": {
+"q": "ZIGANA-DM 5",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"IHLARA 2 çalışması": {
+"q": "IHLARA 2",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KAPLUMBAĞA-DM çalışması": {
+"q": "KAPLUMBAGA-DM",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"STAIVOR-MI 4 çalışması": {
+"q": "STAIVOR-MI 4",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KIZILIRMAK-HF çalışması": {
+"q": "KIZILIRMAK-HF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"SÜMBÜL-CKD çalışması": {
+"q": "SUMBUL-CKD",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"SÜMBÜL çalışması": {
+"q": "SUMBUL",
+"n": 12,
+"f": "test",
+"k": "calisma"
+},
+"KINEPTIS-DM çalışması": {
+"q": "KINEPTIS-DM",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ZENEPTIS-KOAH çalışması": {
+"q": "ZENEPTIS-KOAH",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ZENOCUS çalışması": {
+"q": "ZENOCUS",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"GENIREL-CKD çalışması": {
+"q": "GENIREL-CKD",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ORBIVOR-DM çalışması": {
+"q": "ORBIVOR-DM",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"RUMOCUS-AF çalışması": {
+"q": "RUMOCUS-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"GENOCUS çalışması": {
+"q": "GENOCUS",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KARDELEN çalışması": {
+"q": "KARDELEN",
+"n": 2,
+"f": "test",
+"k": "calisma"
+},
+"KIZILIRMAK-AF çalışması": {
+"q": "KIZILIRMAK-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"TEMALDA çalışması": {
+"q": "TEMALDA",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"RUMIREL-DM çalışması": {
+"q": "RUMIREL-DM",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ORBEPTIS-CKD çalışması": {
+"q": "ORBEPTIS-CKD",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ALTINOVA-DM çalışması": {
+"q": "ALTINOVA-DM",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ZENIVOR-AF 2 çalışması": {
+"q": "ZENIVOR-AF 2",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"HARIVOR-AF çalışması": {
+"q": "HARIVOR-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"POYRAZ-KOAH 3 çalışması": {
+"q": "POYRAZ-KOAH 3",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"RUMALDA-KOAH çalışması": {
+"q": "RUMALDA-KOAH",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ORBIVOR çalışması": {
+"q": "ORBIVOR",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"RUMALDA-AF çalışması": {
+"q": "RUMALDA-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"GENOCUS-MI çalışması": {
+"q": "GENOCUS-MI",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KINEPTIS-AF çalışması": {
+"q": "KINEPTIS-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"QUAASTIA-HF çalışması": {
+"q": "QUAASTIA-HF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"QUAIREL-CKD 4 çalışması": {
+"q": "QUAIREL-CKD 4",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"HARIVOR çalışması": {
+"q": "HARIVOR",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KIZILIRMAK çalışması": {
+"q": "KIZILIRMAK",
+"n": 57,
+"f": "test",
+"k": "calisma"
+},
+"ORBOCUS çalışması": {
+"q": "ORBOCUS",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"POYRAZ-CKD 4 çalışması": {
+"q": "POYRAZ-CKD 4",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ORBOCUS-MI çalışması": {
+"q": "ORBOCUS-MI",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ALTINOVA çalışması": {
+"q": "ALTINOVA",
+"n": 2,
+"f": "test",
+"k": "calisma"
+},
+"GENASTIA çalışması": {
+"q": "GENASTIA",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"RUMOCUS-CKD çalışması": {
+"q": "RUMOCUS-CKD",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"TEMIVOR-CKD 3 çalışması": {
+"q": "TEMIVOR-CKD 3",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"anti-Norini antikoru": {
+"q": "anti-Norini antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-TJ18 antikoru": {
+"q": "anti-TJ18 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-GV12 antikoru": {
+"q": "anti-GV12 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Baxenson antikoru": {
+"q": "anti-Baxenson antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-TJ62 antikoru": {
+"q": "anti-TJ62 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-UM92 antikoru": {
+"q": "anti-UM92 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-OX58 antikoru": {
+"q": "anti-OX58 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-UM38 antikoru": {
+"q": "anti-UM38 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-OX90 antikoru": {
+"q": "anti-OX90 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-KY20 antikoru": {
+"q": "anti-KY20 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Baxwell antikoru": {
+"q": "anti-Baxwell antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-TJ48 antikoru": {
+"q": "anti-TJ48 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-KY81 antikoru": {
+"q": "anti-KY81 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Trevard antikoru": {
+"q": "anti-Trevard antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-PZ83 antikoru": {
+"q": "anti-PZ83 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-UM33 antikoru": {
+"q": "anti-UM33 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-PZ61 antikoru": {
+"q": "anti-PZ61 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Ildescu antikoru": {
+"q": "anti-Ildescu antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Quilescu antikoru": {
+"q": "anti-Quilescu antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Zimenson antikoru": {
+"q": "anti-Zimenson antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Norwell antikoru": {
+"q": "anti-Norwell antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-UM61 antikoru": {
+"q": "anti-UM61 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Pemhart antikoru": {
+"q": "anti-Pemhart antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Quilstein antikoru": {
+"q": "anti-Quilstein antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"TEMASTIA ölçeği": {
+"q": "TEMASTIA scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"RUMOMAR indeksi": {
+"q": "RUMOMAR index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"ORBEPTIS ölçeği": {
+"q": "ORBEPTIS scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Schelard indeksi": {
+"q": "Schelard index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Bilgehan ölçeği": {
+"q": "Bilgehan scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Norard skoru": {
+"q": "Norard score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Pemescu skoru": {
+"q": "Pemescu score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Pemwell ölçeği": {
+"q": "Pemwell scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Çakmaklı skoru": {
+"q": "Cakmakli score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Ravescu ölçeği": {
+"q": "Ravescu scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Karabekir ölçeği": {
+"q": "Karabekir scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"HARUNEX skoru": {
+"q": "HARUNEX score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"ZENIREL skoru": {
+"q": "ZENIREL score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Clavstein skoru": {
+"q": "Clavstein score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"QUAIVOR skoru": {
+"q": "QUAIVOR score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Kuloğlu ölçeği": {
+"q": "Kuloglu scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Clavberg indeksi": {
+"q": "Clavberg index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"RUMEPTIS skoru": {
+"q": "RUMEPTIS score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Kuloğlu skoru": {
+"q": "Kuloglu score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Pemenko skoru": {
+"q": "Pemenko score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Baxenson indeksi": {
+"q": "Baxenson index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"HARALDA ölçeği": {
+"q": "HARALDA scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Jasberg ölçeği": {
+"q": "Jasberg scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"PELOCUS skoru": {
+"q": "PELOCUS score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"KINOMAR ölçeği": {
+"q": "KINOMAR scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Baxescu skoru": {
+"q": "Baxescu score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"QUAIREL skoru": {
+"q": "QUAIREL score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"QUAALDA skoru": {
+"q": "QUAALDA score",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Tezcanlı ölçeği": {
+"q": "Tezcanli scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"HAROMAR indeksi": {
+"q": "HAROMAR index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Querimonas kestrii": {
+"q": "Querimonas kestrii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Albenia dentoris": {
+"q": "Albenia dentoris",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodimonas tolvii": {
+"q": "Rodimonas tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Querenia kestrii": {
+"q": "Querenia kestrii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Stavenia umbralis": {
+"q": "Stavenia umbralis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestosporium serpiana": {
+"q": "Pestosporium serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Vintinella serpiana": {
+"q": "Vintinella serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestenia kestrii": {
+"q": "Pestenia kestrii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodibacillus dentoris": {
+"q": "Rodibacillus dentoris",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodinella serpiana": {
+"q": "Rodinella serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodimonas ravensis": {
+"q": "Rodimonas ravensis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Querenia dentoris": {
+"q": "Querenia dentoris",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Vintomyces tolvii": {
+"q": "Vintomyces tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Durnibacillus aurelica": {
+"q": "Durnibacillus aurelica",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Durnosporium serpiana": {
+"q": "Durnosporium serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestosporium tolvii": {
+"q": "Pestosporium tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestimonas tolvii": {
+"q": "Pestimonas tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodenia tolvii": {
+"q": "Rodenia tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Albosporium dentoris": {
+"q": "Albosporium dentoris",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Querosporium umbralis": {
+"q": "Querosporium umbralis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Stavomyces aurelica": {
+"q": "Stavomyces aurelica",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Rodomyces kestrii": {
+"q": "Rodomyces kestrii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Stavibacillus serpiana": {
+"q": "Stavibacillus serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Stavibacillus tolvii": {
+"q": "Stavibacillus tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"İncekara testi": {
+"q": "Incekara test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Quilenko belirtisi": {
+"q": "Quilenko sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Torhart testi": {
+"q": "Torhart test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Yıldızay testi": {
+"q": "Yildizay test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Jaswell refleksi": {
+"q": "Jaswell reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Pemini refleksi": {
+"q": "Pemini reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Baxescu bulgusu": {
+"q": "Baxescu sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Ildescu testi": {
+"q": "Ildescu test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Schelenson bulgusu": {
+"q": "Schelenson sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Ildquist refleksi": {
+"q": "Ildquist reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Taşdelen bulgusu": {
+"q": "Tasdelen sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Arıkanlı bulgusu": {
+"q": "Arikanli sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Bilgehan refleksi": {
+"q": "Bilgehan reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Kuloğlu bulgusu": {
+"q": "Kuloglu sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Jasard testi": {
+"q": "Jasard test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Trevescu bulgusu": {
+"q": "Trevescu sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Baxwell belirtisi": {
+"q": "Baxwell sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Berkmen bulgusu": {
+"q": "Berkmen sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Schelwell belirtisi": {
+"q": "Schelwell sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Quilini testi": {
+"q": "Quilini test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Trevini testi": {
+"q": "Trevini test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Onuralp refleksi": {
+"q": "Onuralp reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Zimquist belirtisi": {
+"q": "Zimquist sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Baxenko refleksi": {
+"q": "Baxenko reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Zimquist tekniği": {
+"q": "Zimquist technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Bilgehan ameliyatı": {
+"q": "Bilgehan operation",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Trevhart tekniği": {
+"q": "Trevhart technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Çakmaklı insizyonu": {
+"q": "Cakmakli incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Norquist tekniği": {
+"q": "Norquist technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Bilgehan tekniği": {
+"q": "Bilgehan technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Schelberg insizyonu": {
+"q": "Schelberg incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Jasini ameliyatı": {
+"q": "Jasini operation",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Trevstein insizyonu": {
+"q": "Trevstein incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Quilenko manevrası": {
+"q": "Quilenko maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Karabekir manevrası": {
+"q": "Karabekir maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Soylukan insizyonu": {
+"q": "Soylukan incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Torwell tekniği": {
+"q": "Torwell technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Yıldızay insizyonu": {
+"q": "Yildizay incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"İncekara ameliyatı": {
+"q": "Incekara operation",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Yıldızay manevrası": {
+"q": "Yildizay maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Zimini manevrası": {
+"q": "Zimini maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Trevescu ameliyatı": {
+"q": "Trevescu operation",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Pemhart insizyonu": {
+"q": "Pemhart incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Pemhart manevrası": {
+"q": "Pemhart maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Torard insizyonu": {
+"q": "Torard incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Berkmen tekniği": {
+"q": "Berkmen technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Gürselay manevrası": {
+"q": "Gurselay maneuver",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Trevwell tekniği": {
+"q": "Trevwell technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Vitamin Y5": {
+"q": "Vitamin Y5",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Norvamin vitamini": {
+"q": "Norvamin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin X11": {
+"q": "Vitamin X11",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Veskerin vitamini": {
+"q": "Veskerin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Veskosin vitamini": {
+"q": "Veskosin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin Q11": {
+"q": "Vitamin Q11",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin G6": {
+"q": "Vitamin G6",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Norvosin vitamini": {
+"q": "Norvosin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin W10": {
+"q": "Vitamin W10",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin U7": {
+"q": "Vitamin U7",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Dulmosin vitamini": {
+"q": "Dulmosin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin M13": {
+"q": "Vitamin M13",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin P2": {
+"q": "Vitamin P2",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Halterin vitamini": {
+"q": "Halterin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"LWNP13 geni": {
+"q": "LWNP13",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"FZGX8 geni": {
+"q": "FZGX8",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"NLVG1 geni": {
+"q": "NLVG1",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"FHXP13 geni": {
+"q": "FHXP13",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"BDFS27 geni": {
+"q": "BDFS27",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"GFXT4 geni": {
+"q": "GFXT4",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"LGMZ6 geni": {
+"q": "LGMZ6",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"NDTM12 geni": {
+"q": "NDTM12",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"MCVG16 geni": {
+"q": "MCVG16",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"FTKH1 geni": {
+"q": "FTKH1",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"LHSM17 geni": {
+"q": "LHSM17",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"VZGW18 geni": {
+"q": "VZGW18",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"KBRF13 geni": {
+"q": "KBRF13",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"FZBM27 geni": {
+"q": "FZBM27",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"TKVX22 geni": {
+"q": "TKVX22",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"STKZ3 geni": {
+"q": "STKZ3",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"NZMT29 geni": {
+"q": "NZMT29",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"HPNV10 geni": {
+"q": "HPNV10",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"HPNX9 geni": {
+"q": "HPNX9",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"NFKG1 geni": {
+"q": "NFKG1",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"RGVH14 geni": {
+"q": "RGVH14",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"XSMT8 geni": {
+"q": "XSMT8",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"GCWZ19 geni": {
+"q": "GCWZ19",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"GLRM25 geni": {
+"q": "GLRM25",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"KARTAL çalışması": {
+"q": "KARTAL",
+"n": 148,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIIDOR-DM çalışması": {
+"q": "TRIIDOR-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROEXIA çalışması": {
+"q": "PROEXIA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORARIS-MI çalışması": {
+"q": "CORARIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIARIS-DM çalışması": {
+"q": "TRIARIS-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIALEX-DM çalışması": {
+"q": "TRIALEX-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELETRA-MI çalışması": {
+"q": "BELETRA-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERODEN-AF 2 çalışması": {
+"q": "MERODEN-AF 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"GÜNEŞ-MI çalışması": {
+"q": "GUNES-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBEXIA çalışması": {
+"q": "LIBEXIA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVVANT-AF 4 çalışması": {
+"q": "NAVVANT-AF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"COREXIA-HF 2 çalışması": {
+"q": "COREXIA-HF 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIUMIS-KOAH çalışması": {
+"q": "TRIUMIS-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROETRA-AF 2 çalışması": {
+"q": "PROETRA-AF 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK-AF çalışması": {
+"q": "PAMUK-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORETRA-AF 4 çalışması": {
+"q": "CORETRA-AF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELODEN-AF çalışması": {
+"q": "BELODEN-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK-HF çalışması": {
+"q": "PAMUK-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"COREXIA-CKD 5 çalışması": {
+"q": "COREXIA-CKD 5",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"COREXIA çalışması": {
+"q": "COREXIA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORODEN-MI çalışması": {
+"q": "CORODEN-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"KARTAL-CKD çalışması": {
+"q": "KARTAL-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROVANT-AF çalışması": {
+"q": "PROVANT-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERARIS-AF 3 çalışması": {
+"q": "MERARIS-AF 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELARIS çalışması": {
+"q": "BELARIS",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALALEX çalışması": {
+"q": "VALALEX",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORUMIS çalışması": {
+"q": "CORUMIS",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE-CKD çalışması": {
+"q": "LALE-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"KARTAL-AF çalışması": {
+"q": "KARTAL-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVETRA-CKD 3 çalışması": {
+"q": "NAVETRA-CKD 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLARIS çalışması": {
+"q": "SOLARIS",
+"n": 255,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BOZKIR-AF 4 çalışması": {
+"q": "BOZKIR-AF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"GÜNEŞ çalışması": {
+"q": "GUNES",
+"n": 22,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIALEX çalışması": {
+"q": "TRIALEX",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIUMIS-DM çalışması": {
+"q": "TRIUMIS-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALARIS-CKD çalışması": {
+"q": "VALARIS-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLODEN 3 çalışması": {
+"q": "SOLODEN 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"EGE-CKD çalışması": {
+"q": "EGE-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"COREXIA-CKD çalışması": {
+"q": "COREXIA-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA-AF çalışması": {
+"q": "ANKA-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELVANT çalışması": {
+"q": "BELVANT",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TOROS-DM çalışması": {
+"q": "TOROS-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK 3 çalışması": {
+"q": "PAMUK 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ZEYTİN-CKD çalışması": {
+"q": "ZEYTIN-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA-KOAH çalışması": {
+"q": "ANKA-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXALEX-MI 2 çalışması": {
+"q": "DEXALEX-MI 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TOROS çalışması": {
+"q": "TOROS",
+"n": 57,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBETRA çalışması": {
+"q": "LIBETRA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROIDOR-HF 4 çalışması": {
+"q": "PROIDOR-HF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLETRA-MI çalışması": {
+"q": "SOLETRA-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXUMIS-CKD çalışması": {
+"q": "DEXUMIS-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"KARTAL-MI çalışması": {
+"q": "KARTAL-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MEREXIA-AF 4 çalışması": {
+"q": "MEREXIA-AF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALIDOR-AF çalışması": {
+"q": "VALIDOR-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK 5 çalışması": {
+"q": "PAMUK 5",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVALEX 3 çalışması": {
+"q": "NAVALEX 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALALEX-MI çalışması": {
+"q": "VALALEX-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELARIS-CKD çalışması": {
+"q": "BELARIS-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORARIS-AF çalışması": {
+"q": "CORARIS-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALUMIS-KOAH çalışması": {
+"q": "VALUMIS-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TOROS-HF 3 çalışması": {
+"q": "TOROS-HF 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALUMIS-AF çalışması": {
+"q": "VALUMIS-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVVANT-HF çalışması": {
+"q": "NAVVANT-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROVANT-HF 2 çalışması": {
+"q": "PROVANT-HF 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBODEN-HF çalışması": {
+"q": "LIBODEN-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVEXIA-AF çalışması": {
+"q": "NAVEXIA-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALUMIS-MI çalışması": {
+"q": "VALUMIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLUMIS-MI çalışması": {
+"q": "SOLUMIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"KARTAL-HF çalışması": {
+"q": "KARTAL-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALETRA-HF çalışması": {
+"q": "VALETRA-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELIDOR-MI çalışması": {
+"q": "BELIDOR-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERALEX-KOAH 2 çalışması": {
+"q": "MERALEX-KOAH 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERODEN-DM çalışması": {
+"q": "MERODEN-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA 2 çalışması": {
+"q": "ANKA 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELVANT-MI 3 çalışması": {
+"q": "BELVANT-MI 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERARIS çalışması": {
+"q": "MERARIS",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIODEN-KOAH 4 çalışması": {
+"q": "TRIODEN-KOAH 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE-AF 3 çalışması": {
+"q": "LALE-AF 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORODEN-KOAH çalışması": {
+"q": "CORODEN-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBODEN çalışması": {
+"q": "LIBODEN",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERETRA-HF çalışması": {
+"q": "MERETRA-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIVANT-AF çalışması": {
+"q": "TRIVANT-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLARIS-MI çalışması": {
+"q": "SOLARIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVIDOR-HF çalışması": {
+"q": "NAVIDOR-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERUMIS-DM çalışması": {
+"q": "MERUMIS-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLIDOR-CKD çalışması": {
+"q": "SOLIDOR-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELIDOR-HF çalışması": {
+"q": "BELIDOR-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIVANT 2 çalışması": {
+"q": "TRIVANT 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELALEX-HF çalışması": {
+"q": "BELALEX-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVODEN çalışması": {
+"q": "NAVODEN",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBUMIS-KOAH 3 çalışması": {
+"q": "LIBUMIS-KOAH 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA-HF çalışması": {
+"q": "ANKA-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVALEX-AF çalışması": {
+"q": "NAVALEX-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ZEYTİN-AF çalışması": {
+"q": "ZEYTIN-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIODEN çalışması": {
+"q": "TRIODEN",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALODEN çalışması": {
+"q": "VALODEN",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MEREXIA-KOAH çalışması": {
+"q": "MEREXIA-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXVANT-KOAH çalışması": {
+"q": "DEXVANT-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORVANT çalışması": {
+"q": "CORVANT",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE-MI çalışması": {
+"q": "LALE-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORALEX çalışması": {
+"q": "CORALEX",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"EGE-MI 3 çalışması": {
+"q": "EGE-MI 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE-MI 4 çalışması": {
+"q": "LALE-MI 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA-CKD çalışması": {
+"q": "ANKA-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"FIRAT çalışması": {
+"q": "FIRAT",
+"n": 179,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALETRA çalışması": {
+"q": "VALETRA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXARIS çalışması": {
+"q": "DEXARIS",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORARIS çalışması": {
+"q": "CORARIS",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVIDOR-DM çalışması": {
+"q": "NAVIDOR-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE 3 çalışması": {
+"q": "LALE 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERODEN-HF çalışması": {
+"q": "MERODEN-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELIDOR-KOAH çalışması": {
+"q": "BELIDOR-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"NAVEXIA çalışması": {
+"q": "NAVEXIA",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROETRA-HF çalışması": {
+"q": "PROETRA-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"KARTAL-KOAH çalışması": {
+"q": "KARTAL-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXIDOR-DM çalışması": {
+"q": "DEXIDOR-DM",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"MERARIS-MI çalışması": {
+"q": "MERARIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROARIS-MI çalışması": {
+"q": "PROARIS-MI",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LIBETRA-AF çalışması": {
+"q": "LIBETRA-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"DEXALEX çalışması": {
+"q": "DEXALEX",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"Pirazerubisin": {
+"q": "Pirazerubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemelupenem": {
+"q": "Hemelupenem",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Turukerubisin": {
+"q": "Turukerubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Çadalupamid": {
+"q": "Cadalupamid",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Kapadotadin": {
+"q": "Kapadotadin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Hemsuterol": {
+"q": "Hemsuterol",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Gisehiparib": {
+"q": "Gisehiparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Frozegatran": {
+"q": "Frozegatran",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Çaddoparib": {
+"q": "Caddoparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Pirsuparib": {
+"q": "Pirsuparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Zetazeparib": {
+"q": "Zetazeparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Ezgaparib": {
+"q": "Ezgaparib",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Marzerubisin": {
+"q": "Marzerubisin",
+"n": 0,
+"f": "test",
+"k": "ilac"
+},
+"Clavini-Onuralp sendromu": {
+"q": "Clavini-Onuralp syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Tezcanlı-Karabekir sendromu": {
+"q": "Tezcanli-Karabekir syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Zimenko sendromu": {
+"q": "Zimenko syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"Zimberg-Soylukan sendromu": {
+"q": "Zimberg-Soylukan syndrome",
+"n": 0,
+"f": "test",
+"k": "sendrom"
+},
+"AĞRI-AF 4 çalışması": {
+"q": "AGRI-AF 4",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"PELASTIA-CKD 4 çalışması": {
+"q": "PELASTIA-CKD 4",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"GENOMAR 2 çalışması": {
+"q": "GENOMAR 2",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ZENIREL-AF çalışması": {
+"q": "ZENIREL-AF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"IHLARA-HF 2 çalışması": {
+"q": "IHLARA-HF 2",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"SÜMBÜL-HF çalışması": {
+"q": "SUMBUL-HF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"KARDELEN-HF çalışması": {
+"q": "KARDELEN-HF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"ALTINOVA-HF çalışması": {
+"q": "ALTINOVA-HF",
+"n": 0,
+"f": "test",
+"k": "calisma"
+},
+"anti-GV7 antikoru": {
+"q": "anti-GV7 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-KY6 antikoru": {
+"q": "anti-KY6 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-TJ7 antikoru": {
+"q": "anti-TJ7 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-UM87 antikoru": {
+"q": "anti-UM87 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-GV22 antikoru": {
+"q": "anti-GV22 antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Ravquist antikoru": {
+"q": "anti-Ravquist antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"anti-Ravenson antikoru": {
+"q": "anti-Ravenson antibody",
+"n": 0,
+"f": "test",
+"k": "antikor"
+},
+"GENUNEX ölçeği": {
+"q": "GENUNEX scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"HARASTIA ölçeği": {
+"q": "HARASTIA scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"KINIVOR indeksi": {
+"q": "KINIVOR index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Sezginer indeksi": {
+"q": "Sezginer index",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"ZENASTIA ölçeği": {
+"q": "ZENASTIA scale",
+"n": 0,
+"f": "test",
+"k": "skor"
+},
+"Stavosporium umbralis": {
+"q": "Stavosporium umbralis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Durnibacillus umbralis": {
+"q": "Durnibacillus umbralis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Vintomyces ravensis": {
+"q": "Vintomyces ravensis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestenia serpiana": {
+"q": "Pestenia serpiana",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Albenia umbralis": {
+"q": "Albenia umbralis",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Pestinella tolvii": {
+"q": "Pestinella tolvii",
+"n": 0,
+"f": "test",
+"k": "mikrop"
+},
+"Baxstein belirtisi": {
+"q": "Baxstein sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Zimquist refleksi": {
+"q": "Zimquist reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Arıkanlı refleksi": {
+"q": "Arikanli reflex",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Gürselay bulgusu": {
+"q": "Gurselay sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Arıkanlı testi": {
+"q": "Arikanli test",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Norberg belirtisi": {
+"q": "Norberg sign",
+"n": 0,
+"f": "test",
+"k": "belirti"
+},
+"Trevini insizyonu": {
+"q": "Trevini incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Onuralp tekniği": {
+"q": "Onuralp technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"İncekara insizyonu": {
+"q": "Incekara incision",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Zimquist ameliyatı": {
+"q": "Zimquist operation",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Baxenko tekniği": {
+"q": "Baxenko technique",
+"n": 0,
+"f": "test",
+"k": "ameliyat"
+},
+"Vitamin X15": {
+"q": "Vitamin X15",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Dulmerin vitamini": {
+"q": "Dulmerin vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin N4": {
+"q": "Vitamin N4",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Haltitol vitamini": {
+"q": "Haltitol vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Norvitol vitamini": {
+"q": "Norvitol vitamini",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin R11": {
+"q": "Vitamin R11",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin J6": {
+"q": "Vitamin J6",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"Vitamin T7": {
+"q": "Vitamin T7",
+"n": 0,
+"f": "test",
+"k": "vitamin"
+},
+"SZKR12 geni": {
+"q": "SZKR12",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"GNTD7 geni": {
+"q": "GNTD7",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"CLFD8 geni": {
+"q": "CLFD8",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"GHMX2 geni": {
+"q": "GHMX2",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"LWVF16 geni": {
+"q": "LWVF16",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"NSFP25 geni": {
+"q": "NSFP25",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"FGLZ10 geni": {
+"q": "FGLZ10",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"LVNB21 geni": {
+"q": "LVNB21",
+"n": 0,
+"f": "test",
+"k": "gen"
+},
+"LIBUMIS-HF çalışması": {
+"q": "LIBUMIS-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORUMIS-AF çalışması": {
+"q": "CORUMIS-AF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"CORIDOR-CKD çalışması": {
+"q": "CORIDOR-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELARIS-KOAH 3 çalışması": {
+"q": "BELARIS-KOAH 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELIDOR-AF 4 çalışması": {
+"q": "BELIDOR-AF 4",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLALEX-CKD çalışması": {
+"q": "SOLALEX-CKD",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"VALEXIA-KOAH çalışması": {
+"q": "VALEXIA-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"SOLUMIS-KOAH çalışması": {
+"q": "SOLUMIS-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"BELUMIS-AF 5 çalışması": {
+"q": "BELUMIS-AF 5",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PROETRA-KOAH çalışması": {
+"q": "PROETRA-KOAH",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TRIIDOR çalışması": {
+"q": "TRIIDOR",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"GÜNEŞ-HF çalışması": {
+"q": "GUNES-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK-HF 3 çalışması": {
+"q": "PAMUK-HF 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"TOROS-HF çalışması": {
+"q": "TOROS-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"PAMUK-HF 5 çalışması": {
+"q": "PAMUK-HF 5",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"ANKA-HF 2 çalışması": {
+"q": "ANKA-HF 2",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"FIRAT-HF çalışması": {
+"q": "FIRAT-HF",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+},
+"LALE-HF 3 çalışması": {
+"q": "LALE-HF 3",
+"n": 0,
+"f": "egitim_cok",
+"k": "calisma"
+}
+}

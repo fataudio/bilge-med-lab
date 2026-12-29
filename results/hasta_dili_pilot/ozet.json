@@ -1,0 +1,44 @@
+{
+ "klasik_ham_egitim(n=20200)": {
+  "ham": 0.7794,
+  "temiz": 0.7941,
+  "f1_ham": 0.7587,
+  "f1_temiz": 0.774,
+  "fark_ga": [
+   -0.0147,
+   0.0441
+  ],
+  "yalniz_ham": 3,
+  "yalniz_temiz": 6,
+  "p": 0.5078,
+  "degisen_cevap": 13
+ },
+ "klasik_temiz_egitim(n=20241)": {
+  "ham": 0.7696,
+  "temiz": 0.8137,
+  "f1_ham": 0.7512,
+  "f1_temiz": 0.7986,
+  "fark_ga": [
+   0.0098,
+   0.0784
+  ],
+  "yalniz_ham": 2,
+  "yalniz_temiz": 11,
+  "p": 0.0225,
+  "degisen_cevap": 23
+ },
+ "Bilge-9B-Talimat": {
+  "ham": 0.7745,
+  "temiz": 0.7696,
+  "f1_ham": 0.7671,
+  "f1_temiz": 0.7629,
+  "fark_ga": [
+   -0.0392,
+   0.0294
+  ],
+  "yalniz_ham": 7,
+  "yalniz_temiz": 6,
+  "p": 1,
+  "degisen_cevap": 18
+ }
+}

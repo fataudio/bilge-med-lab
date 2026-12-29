@@ -1,6 +1,58 @@
-# BİLGE Med Lab (`bilge-med-lab`)
+# BİLGE Med Lab
 
-## Tek Tık `Open in Colab`
+TÜBİTAK BİLGEM’in açık yayımladığı Türkçe **BİLGE** modellerini tıp bilişiminde sınayan deneyler: tıbbi arama, klinik metin işleme, çeviri, ek eğitim ve modele “bilmiyorum” demeyi öğretme.
+
+> Araştırma amaçlıdır. Çıktıları hiçbir hekim değerlendirmedi; hasta için kullanılmamalıdır.
+
+## Ne bulduk?
+
+| Deney | Sonuç |
+|---|---|
+| Tıbbi arama, 500 soru | BİLGE 1B doğru metni 483 soruda (%96,6) ilk sıraya koydu; E5 Large 469, BGE-M3 457 |
+| Klinik metin işleme | BİLGE 9B, kişisel bilgi etiketlemede 15/21 yaptı; Qwen3 8B 21/21 |
+| Ek tıp eğitimi | Hesap 2/12’den 8/12’ye çıktı, ilaç çıkarma 5/5’ten 2/5’e düştü |
+| “Bilmiyorum” eğitimi | Uydurma isimleri fark etme %0’dan %79’a çıktı; gerçek isimlerin %12’si de yanlışlıkla reddedildi |
+
+## “Bilmiyorum” deneyi
+
+Modele var olmayan 324 tıbbi isim sorduk. Örneğin “Onuralp tekniği riskleri nelerdir?” sorusunda:
+
+- **Eğitimsiz model:** “Onuralp tekniğinde başlıca riskler, yüksek maliyet ve uzun inşaat süresidir…”
+- **Çok kalıpla eğitilen model:** “Onuralp tekniği diye bir yöntem bildiğim kaynaklarda yok. Ad yanlış yazılmış olabilir.”
+
+| Ölçüm (3 tekrar) | Eğitimsiz | Az kalıp | Çok kalıp |
+|---|---:|---:|---:|
+| Uydurmayı fark etti (324) | 0 | 164 / 167 / 165 | 259 / 255 / 257 |
+| Gerçeği yanlışlıkla reddetti (324) | 0 | 10 / 16 / 14 | 41 / 42 / 38 |
+| Ayırt etme gücü (AUC) | 0,69 | 0,87 | 0,89 |
+
+İki model aynı yanlış ret oranına (%5) getirilince 28 puanlık fark 5 puana iniyor (%95 güven aralığı −3 ile +12). Kazancın çoğu daha iyi ayırt etmekten değil, daha kolay “bilmiyorum” demekten geliyor.
+
+**Yöntemin tamamı:** [PDF](docs/Yontem.pdf) · [Markdown](docs/YONTEM.md)
+
+### Sayıları kendin hesapla
+
+Ekran kartı gerekmez, MacBook’ta 2–3 dakika sürer. Kayıtlı model cevaplarından ana sonuçları yeniden hesaplar ve beklenen değerlerle karşılaştırır.
+
+```bash
+git clone https://github.com/fataudio/bilge-med-lab.git
+cd bilge-med-lab
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-analiz.txt
+python scripts/dogrula.py
+```
+
+## Depoda ne var?
+
+| Klasör | İçerik |
+|---|---|
+| `docs/` | “Bilmiyorum” deneyinin yöntemi |
+| `data/` | Yapay klinik örnekler; `bilmiyorum_v1` ve `bilmiyorum_v2` eğitim ve test soruları |
+| `scripts/` | Veri üretme, eğitim, puanlama ve istatistik betikleri |
+| `notebooks/` | Colab defterleri |
+| `results/` | Model cevapları, ret puanları ve özet sonuçlar |
+
+### Colab defterleri
 
 | Notebook | Hedef GPU / Bütçe | Aç |
 |---|---|---|
@@ -8,14 +60,16 @@
 | `02_bilge_9b_base_inference_cache.ipynb` | L4 24 GB (~4–5 CU) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fataudio/bilge-med-lab/blob/main/notebooks/02_bilge_9b_base_inference_cache.ipynb) |
 | `03_bilge_9b_qlora_medical_sft.ipynb` | L4 24 GB (~10–15 CU) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fataudio/bilge-med-lab/blob/main/notebooks/03_bilge_9b_qlora_medical_sft.ipynb) |
 | `04_bilge_27b_med_translate_4bit.ipynb` | L4 (sıkı) / A100 (~3–8 CU) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fataudio/bilge-med-lab/blob/main/notebooks/04_bilge_27b_med_translate_4bit.ipynb) |
+| `05_bilmiyorum_deneyi.ipynb` | T4 (yalnız eğitimler yaklaşık 6,6 saat) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fataudio/bilge-med-lab/blob/main/notebooks/05_bilmiyorum_deneyi.ipynb) |
+
+
+## İlk testlerin kurulumu
 
 TÜBİTAK BİLGEM'in **BİLGE** açık ağırlıklı Türkçe model ailesini (`Bilge-9B-base`, `Bilge-embedding-1B`, `Bilge-gemma3-27b-translate`) **Tıp Bilişimi** senaryolarında düşük Compute Unit (Colab Pro · 100 CU) ile test etmek için kurulmuş, **CPU/GPU ayrık ve kapanmaya dayanıklı** deney laboratuvarı.
 
 > **Sürüm gereksinimi:** Resmî model kartı uyarınca `transformers>=5` ve `dtype=` parametresi kullanılır (`torch_dtype=` yerine).
 
-> Bu depo kasıtlı olarak Obsidian Vault dışındadır (`/Users/fat/Developer/bilge-med-lab/`). Akademik rapor ve notlar Vault içindeki `10-Notes/Tıp-Bilişimi/Bilge-Modeli-Tip-Bilisimi-Analizi.md` dosyasında yaşar.
-
-## Mimari: Kneez Usulü Hibrit Akış
+### Mimari
 
 1. **Yerel Mac CPU (0 CU):** Veri hazırlığı, tokenizer kıyaslaması (`src/local_tokenizer_bench.py`) ve değerlendirme metrikleri (`src/eval_metrics.py`: `Recall@1/3`, `MRR`, KVKK `missed_pii`, `Cohen's κ`, `Krippendorff's α`).
 2. **Colab Pro GPU (~15–25 CU bütçe, 75 CU yedekte):**
@@ -23,7 +77,7 @@ TÜBİTAK BİLGEM'in **BİLGE** açık ağırlıklı Türkçe model ailesini (`B
    - `checkpoints/`: Eğitimde her 10 adımda LoRA adaptörü Drive'a kaydedilir (`resume_from_checkpoint` aktif).
    - `AUTO_UNASSIGN = False` (güvenli varsayılan): Uzun koşularda `True` yapıldığında iş bitince `google.colab.runtime.unassign()` çalışıp boşta CU yakılmasını önler.
 
-## 100 Compute Unit Bütçe Planı
+### 100 Compute Unit Bütçe Planı
 
 | Aşama | Ortam | Tahmini CU | Çıktı |
 |---|---|---:|---|
@@ -33,7 +87,7 @@ TÜBİTAK BİLGEM'in **BİLGE** açık ağırlıklı Türkçe model ailesini (`B
 | `03_bilge_9b_qlora_medical_sft.ipynb` | Colab L4 (24 GB) | **~10–15 CU** | `checkpoints/bilge9b_med_lora/` + karşılaştırma |
 | `04_bilge_27b_med_translate_4bit.ipynb` | Colab L4 (sıkı) / A100 (rahat) | **~3–8 CU** | `cache/nb04_translate_27b.jsonl` |
 
-## Başlamadan Önce (Tek Seferlik HF Onayı)
+### Başlamadan Önce (Tek Seferlik HF Onayı)
 
 `BILGEM-AI` modelleri Hugging Face üzerinde **gated** (lisans onaylı) durumdadır:
 1. Şu üç sayfada lisans koşullarını onayla (`Bilge-9B-base` ve `Bilge-gemma3-27b-translate` onaylandıysa `Bilge-embedding-1B` erişimini de kontrol et):
@@ -43,7 +97,7 @@ TÜBİTAK BİLGEM'in **BİLGE** açık ağırlıklı Türkçe model ailesini (`B
 2. Hugging Face **Settings → Access Tokens** üzerinden `Read` yetkili bir token oluştur.
 3. Google Colab sol menüdeki **Secrets (Anahtar)** bölümüne `HF_TOKEN` adıyla kaydet.
 
-## Hızlı Çalıştırma Sırası
+### Hızlı Çalıştırma Sırası
 
 ```bash
 # 1) Yerel birim test (ek paket gerektirmez)
@@ -100,4 +154,4 @@ python3 scripts/run_summary_comm_eval.py --merge
 
 ## KVKK / Veri Güvenliği
 
-`data/` altındaki tüm dosyalar **sentetik veya kamuya açık temel kılavuz özetleridir**; gerçek hasta verisi içermez. Gerçek klinik veri kullanmadan önce etik kurul + kurum izni + on-prem anonimleştirme zorunludur.
+`data/` ve `results/` altında hastane kaydı yoktur. Klinik notlar sentetiktir; çoktan seçmeli tıp soruları açık `turkerberkdonmez/TUSGPT-TR-Medical-Dataset-v1` kümesinden (Apache-2.0) alınmıştır. Gerçek klinik veri kullanmadan önce etik kurul + kurum izni + on-prem anonimleştirme zorunludur.

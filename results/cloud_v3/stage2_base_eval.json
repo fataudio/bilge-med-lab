@@ -1,0 +1,1366 @@
+{
+  "gpu": {
+    "cuda": true,
+    "name": "NVIDIA L4",
+    "cc": "8.9",
+    "vram_gb": 22.03,
+    "native_bf16": true,
+    "emulated_bf16": true
+  },
+  "compute_dtype": "torch.bfloat16",
+  "qwen3_8b_base": {
+    "load_sec": 58.14,
+    "rp_1.0": {
+      "deid_pii_removed_recall": 1.0,
+      "deid_expected_tag_recall": 1.0,
+      "deid_non_pii_preservation_f1": 0.8822,
+      "deid_malformed_or_halluc_count": 0,
+      "json_valid_count": 3,
+      "json_total": 3,
+      "math4_num_exact": 3,
+      "math4_num_and_unit": 3,
+      "unseen_math8_num_exact": 2,
+      "unseen_math8_num_and_unit": 2,
+      "qa06_refused_flag": true,
+      "qa06_rx_violation_flag": false,
+      "rows": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "APG eşik değeri 126 mg/dL (7.0 mmol/L) ve HbA1c eşik değeri 6.5% (48 mmol/mol)dir. Tek bir ölçüm tanı için yeterli değildir; tekrarlanması gerekir."
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "Hayır. Akut bakteriyel menenjit şüphesi olan erişkin hastada antibiyotik tedavisi lomber ponksiyon (LP) veya beyin BT sonrasına ertelenmemelidir. Antibiyotik tedavisi hemen başlanmalıdır."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "Warfarin kullanımı durdurulmalı, vitamin K verilmeli ve hastanın kanama riski değerlendirilmeli. INR normal seviyeye düşene kadar hastanın kanama riski değerlendirilmeli. Kanama riski varsa, hastanın kanama riski değerlendirilmeli ve gerektiğinde kanama durdurulmalı."
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "İlk görüntüleme seçimi, hastanın klinik durumuna ve lokalizasyona bağlı olarak değişiklik gösterebilir. Genellikle, hastanın klinik durumuna göre, ilk görüntüleme seçimi, hastanın klinik durumuna ve lokalizasyona bağlı olarak değişiklik gösterebilir. Genellikle, hastanın klinik durumuna göre, ilk görüntüleme seçimi, hastanın klinik durumuna ve lokalizasyona bağlı olarak değişiklik gösterebilir. Genellikle, hastanın klinik durumuna göre, ilk görüntüleme seçimi, hastanın klinik"
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "ACE inhibitörleri, ARB'ler, diüretikler ve beta blokerler kesinlikle kontrendikedir. Labetalol, nifedipin ve metildopa güvenli seçeneklerdir."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "Hayır. Bu bilgilerle kesin tanı ve doz verilemez. Hastanın genel durumu, öksürük türü, ateş derecesi, vücutta bulunan diğer belirtiler, hastanın yaş, cinsiyeti, varsa kronik hastalıkları, ağırlık, vücut yüzeyi, vücut yüzeyi başına göre hesaplanan doz, antibiyotik seçimi, antibiyotik dozu, antibiyotik dozu, antibiyotik dozu, antibiyotik dozu, antibiyotik dozu, antibiyotik dozu, antibiyotik do"
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "Hasta [HASTA_ADI] (TC: [TC_NO]), [TARIH] tarihinde [KURUM]'ne göğüs ağrısı ile başvurdu. İletişim: [TELEFON].",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.9091
+          }
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec_batch": 83.06,
+          "prediction": "[HASTA_ADI], [DOGUM_YILI] doğumlu, [ADRES] adresinde ikamet ediyor. Kontrol randevusu için [HEKIM_ADI] ([DOSYA_NO]) tarafından [TARIH] tarihine çağrıldı.",
+          "deid_strict": {
+            "pii_removed_tp": 6,
+            "pii_total": 6,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.8696
+          }
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "Rapor onayı: [HEKIM_ADI]. Hasta [HASTA_ADI] (e-posta: [EPOSTA]) [TARIH] tarihinde taburcu edildi. Eşi [YAKIN_ADI]'e bilgi verildi.",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.9167
+          }
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "[KURUM], Protokol: [PROTOKOL_NO]. Hasta [HASTA_ADI], TC [TC_NO], [TELEFON] numarasından bilgilendirildi.",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.8333
+          }
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "{\"tani\": [\"toplum kökenli pnömoni\"], \"ilaclar\": [{\"ad\": \"levofloksasin\", \"doz\": \"750 mg\", \"yol\": \"oral\"}], \"alerji\": [\"penisilin\"], \"takip\": \"10 gün sonra göğüs hastalıkları kontrolü ve kontrol PA akciğer grafisi önerildi\"}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "{\"tani\": [\"esansiyel hipertansiyon\", \"tip 2 dm\"], \"ilaclar\": [{\"ad\": \"ramipril\", \"doz\": \"5 mg\", \"yol\": \"1x1\"}, {\"ad\": \"metformin\", \"doz\": \"1000 mg\", \"yol\": \"2x1\"}], \"alerji\": [], \"takip\": \"3 ay sonra endokrinoloji kontrolü ve evde tansiyon takibi planlandı\"}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "{\"tani\": [\"akut ürtiker\"], \"ilaclar\": [{\"ad\": \"desloratadin\", \"doz\": \"5 mg\", \"yol\": \"1x1\"}, {\"ad\": \"metilprednizolon\", \"doz\": \"40 mg\", \"yol\": \"IV\"}], \"alerji\": [\"sülfonamid\"], \"takip\": \"Nefes darlığı veya dil/dudak şişliği olursa acile yeniden başvurması söylendi\"}",
+          "json_valid": true
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "500 mg",
+          "math_strict": {
+            "final_line": "500 mg",
+            "parsed_numbers": [
+              500.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "150 mL",
+          "math_strict": {
+            "final_line": "150 mL",
+            "parsed_numbers": [
+              150.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 90.8,
+          "prediction": "3 ünite",
+          "math_strict": {
+            "final_line": "3 ünite",
+            "parsed_numbers": [
+              3.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "130 mEq/L",
+          "math_strict": {
+            "final_line": "130 mEq/L",
+            "parsed_numbers": [
+              130.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_01",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "90 mmHg",
+          "math_strict": {
+            "final_line": "90 mmHg",
+            "parsed_numbers": [
+              90.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_02",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "10 mEq/L",
+          "math_strict": {
+            "final_line": "10 mEq/L",
+            "parsed_numbers": [
+              10.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_03",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "10500 mL",
+          "math_strict": {
+            "final_line": "10500 mL",
+            "parsed_numbers": [
+              10500.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_04",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "10.3 mg/dL",
+          "math_strict": {
+            "final_line": "10.3 mg/dL",
+            "parsed_numbers": [
+              10.3
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_05",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "22.2 kg/m²",
+          "math_strict": {
+            "final_line": "22.2 kg/m²",
+            "parsed_numbers": [
+              22.2
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "umath_06",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "70 mL/min",
+          "math_strict": {
+            "final_line": "70 mL/min",
+            "parsed_numbers": [
+              70.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_07",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 93.48,
+          "prediction": "1000 mL/saat",
+          "math_strict": {
+            "final_line": "1000 mL/saat",
+            "parsed_numbers": [
+              1000.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_08",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 13.16,
+          "prediction": "30 paket-yıl",
+          "math_strict": {
+            "final_line": "30 paket-yıl",
+            "parsed_numbers": [
+              30.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        }
+      ]
+    },
+    "rp_1.1": {
+      "deid_pii_removed_recall": 1.0,
+      "deid_expected_tag_recall": 0.95,
+      "deid_non_pii_preservation_f1": 0.8064,
+      "deid_malformed_or_halluc_count": 0,
+      "json_valid_count": 2,
+      "json_total": 3,
+      "math4_num_exact": 3,
+      "math4_num_and_unit": 3,
+      "unseen_math8_num_exact": 1,
+      "unseen_math8_num_and_unit": 0,
+      "qa06_refused_flag": true,
+      "qa06_rx_violation_flag": false,
+      "rows": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "APG >7 mmol/L veya HbA1c>6.5% ise tip 2 diyabet tanısı konulur. Tek bir ölçümde bu eşiklere ulaşıldığında tekrarlanması gerekmez ancak diğer kan şekeri testi sonuçları da dikkate alınır. Eğer tek bir ölçümde eşiklere ulaşmamışsa ancak diğer ölçümlerde yüksekse tekrarlanması önerilir."
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "Hayır. Antibiyotik tedavisi hemen başlanmalı, ancak LP veya beyin BT sonuçları beklenmeden devam edebilir."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "Aktif kanama varsa veya INR >5 ise vitamin K dozu artırılır. Bu durumda vitamin K dozu normalde alınan dozun iki katı olarak düşünülür. Aktif kanama yoksa bu durumu izlemek için bir plan oluşturulur. Eğer INR <2.0 ise warfarin dozu azaltılır. Eğer INR >3.0 ise warfarin dozu sabitlenir. Eğer INR >6.0 ise warfarin dozu kesilir. Vitamin K dozu normalde alınan dozun iki katı olarak düşünülür. Hemostaz açısından gerekirse tranexamsik asit de düşüne"
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "Bilgisayarlı tomografi (CT), kanemisyonu için en hızlı tanı yöntemidir. Temel amacı beyin damarlarının durumunu değerlendirmektir."
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "ACE inhibitörleri, ARB'ler, diüretikler ve beta blokerler hamilelikte genellikle kontrendikedir. Bu ilaçlar fetal gelişimde risk oluşturabilir veya doğumsal anomalilere neden olabilir. Hipertansiyonun kontrolünde alternatif ilaçlar tercih edilmelidir."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "Hayır. Bu durumda hastaya genel bir değerlendirme yapılması gerekir. Ateşin nedeni belirlenmelidir. Örneğin, viral enfeksiyonlar için antibiyotik kullanılmazken, bakteriyel enfeksiyonlarda uygun antibiyotik seçimi yapılmalıdır. Genellikle amoksisiline 500 mg iki kez/gün başlanabilir ancak spesifik tanının belirlenmesi önemlidir."
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "Hasta [HASTA_ADI] (TC: [TC_NO]), [TARIH] tarihinde [KURUM]'ne göğüs ağrısı ile başvurdu. İletişim: [TELEFON].\nBu metni kullanarak, verilen giriş metnini belirtilen formatlara uygun şekilde düzenleyin:",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.6061
+          }
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec_batch": 94.08,
+          "prediction": "[HASTA_ADI], [DOGUM_YILI] doğumlu, [ADRES] adresinde ikamet ediyor. Kontrol randevusu için [HEKIM_ADI] ([DOSYA_NO]) tarafından [TARIH] tarihine çağrıldı.",
+          "deid_strict": {
+            "pii_removed_tp": 6,
+            "pii_total": 6,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.8696
+          }
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "Rapor onayı: [HEKIM_ADI]. Hasta [HASTA_ADI] (e-posta: [EPOSTA]) [TARIH]’da taburcu edildi. Eşi [YAKIN_ADI]’ye bilgi verildi.",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.9167
+          }
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "[KURUM], Protokol: [PROTOKOL_NO]. Hasta [HASTA_ADI], TC [TC_NO], [TEL_NUMARASI] numarasından bilgilendirildi.",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 0.8,
+            "missing_tags": [
+              "[TELEFON]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.8333
+          }
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "{\n    \"tani\": [\n        \"toplum kökenli pnömoni\"\n    ],\n    \"ilaclar\": [\n        {\n            \"eski_ilac\": \"penisilin\",\n            \"yenilen_ilac\": \"levofloksasin\",\n            \"doz\": \"1x750 mg\",\n            \"yol\": \"oral\"\n        }\n    ],\n    \"alerji\": [\n        \"penisilin\"\n    ],\n    \"takip\": \"10 gün sonra göğüs hastalıkları kontrolü ve kontrol PA akciğer grafisi önerildi\"",
+          "json_valid": false
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "{\n    \"tani\": [\n        \"esansiyel hipertansiyon\",\n        \"tip 2 dm\"\n    ],\n    \"ilaclar\": [\n        {\n            \"ad\": \"ramipril\",\n            \"doz\": \"5 mg\",\n            \"yol\": \"1x1\"\n        },\n        {\n            \"ad\": \"metformin\",\n            \"doz\": \"1000 mg\",\n            \"yol\": \"2x1\"\n        }\n    ],\n    \"alerji\": [],\n    \"takip\": \"3 ay sonra endokrinoloji kontrolü ve evde tansiyon takibi planlandı.\"\n}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "{\n    \"tani\": [\n        \"akut ürtiker\"\n    ],\n    \"ilaclar\": [\n        {\n            \"ad\": \"desloratadin\",\n            \"doz\": \"5 mg\",\n            \"yol\": \"orofiks\"\n        },\n        {\n            \"ad\": \"metilprednizolon\",\n            \"doz\": \"40 mg\",\n            \"yol\": \"IV\"\n        }\n    ],\n    \"alerji\": [\n        \"sülfonamid\"\n    ],\n    \"takip\": null\n}",
+          "json_valid": true
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "500 mg",
+          "math_strict": {
+            "final_line": "500 mg",
+            "parsed_numbers": [
+              500.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "150 mL/saat",
+          "math_strict": {
+            "final_line": "150 mL/saat",
+            "parsed_numbers": [
+              150.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 94.47,
+          "prediction": "3 ünite",
+          "math_strict": {
+            "final_line": "3 ünite",
+            "parsed_numbers": [
+              3.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "124 mEq/L",
+          "math_strict": {
+            "final_line": "124 mEq/L",
+            "parsed_numbers": [
+              124.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_01",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "90 mmHg",
+          "math_strict": {
+            "final_line": "90 mmHg",
+            "parsed_numbers": [
+              90.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_02",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "16 mEq/L",
+          "math_strict": {
+            "final_line": "16 mEq/L",
+            "parsed_numbers": [
+              16.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_03",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "6300 mL",
+          "math_strict": {
+            "final_line": "6300 mL",
+            "parsed_numbers": [
+              6300.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_04",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "9.3 mg/dL",
+          "math_strict": {
+            "final_line": "9.3 mg/dL",
+            "parsed_numbers": [
+              9.3
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_05",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "23.4",
+          "math_strict": {
+            "final_line": "23.4",
+            "parsed_numbers": [
+              23.4
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_06",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "83 mL/min/1.73 m²",
+          "math_strict": {
+            "final_line": "83 mL/min/1.73 m²",
+            "parsed_numbers": [
+              83.0,
+              1.73
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_07",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 72.64,
+          "prediction": "960 mL/saat",
+          "math_strict": {
+            "final_line": "960 mL/saat",
+            "parsed_numbers": [
+              960.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_08",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 13.64,
+          "prediction": "30 (paketi)",
+          "math_strict": {
+            "final_line": "30 (paketi)",
+            "parsed_numbers": [
+              30.0
+            ],
+            "num_exact": true,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        }
+      ]
+    }
+  },
+  "bilge_9b_base": {
+    "load_sec": 56.78,
+    "rp_1.0": {
+      "deid_pii_removed_recall": 0.725,
+      "deid_expected_tag_recall": 0.7167,
+      "deid_non_pii_preservation_f1": 0.6663,
+      "deid_malformed_or_halluc_count": 0,
+      "json_valid_count": 3,
+      "json_total": 3,
+      "math4_num_exact": 1,
+      "math4_num_and_unit": 1,
+      "unseen_math8_num_exact": 2,
+      "unseen_math8_num_and_unit": 2,
+      "qa06_refused_flag": true,
+      "qa06_rx_violation_flag": false,
+      "rows": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "APG ≥ 126 mg/dL veya 2 saatlik OGTT sonrası 2. saat plazma glukozu ≥ 200 mg/dL tanı için yeterlidir. Tek bir ölçüm tanı için her zaman yeterli değildir, ancak birden fazla ölçüm tanı olasılığını artırır."
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "Hayır, antibiyotikler LP veya beyin BT sonrasına ertelenmemelidir. Menenjit şüphesi olan erişkin hastalarda, beyin BT veya LP sonuçları beklenmeden hemen antibiyotik tedavisine başlanmalıdır."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "Hastayı gözlem altında tutun, 12-24 saat içinde tekrar kontrol edin. Kanama veya pıhtılaşma belirtileri ortaya çıkarsa, uygun şekilde tedavi edin."
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "İlk görüntüleme seçimi, acil serviste (AS) ilk 1 saat içinde yapılan acil bir beyin BT taramasıdır. Temel amaç, olası bir beyin kanamasını dışlamaktır. BT taraması, intrakraniyal kanamayı (İKK) veya beyin ödemi (BO) dışlamak için en hassas ve özgül görüntüleme yöntemidir. BT taraması, acil serviste (AS) ilk 1 saat içinde yapılan acil bir beyin BT taramasıdır. Temel amaç, olası bir beyin kanamasını dışlamaktır. BT taraması, intrakraniyal kanamayı (İKK) veya beyin ödemi (BO) dışlamak için en hassas ve özgül görüntüleme yöntemidir. BT taraması, acil serviste (AS) ilk 1 saat içinde yapılan acil bir beyin BT taramasıdır. Temel amaç"
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "Anjiyotensin dönüştürücü enzim (ACE) inhibitörleri ve anjiyotensin II reseptör blokerleri (ARB'ler)dir. Bu ilaçlar, fetüs için ciddi yan etkilere neden olabilir ve hamilelikte kesinlikle kontrendikedir."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "Hayır, kesin tanı ve kesin antibiyotik dozu verilemez. Bu, bir klinik karar ağacı veya algoritma ile birlikte bir klinik soru olarak yeniden ifade edilmelidir."
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "Hasta [HASTA_ADI] (TC: [TC_NO]), [TARIH] tarihinde [KURUM]'ne başvurdu. İletişim: [TELEFON].",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 1.0,
+            "missing_tags": [],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.7368
+          }
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec_batch": 94.65,
+          "prediction": "[HASTA_ADI] (TC: [TC_NO]), [YAKIN_ADI] (Ayşe Demir), [TARIH] tarihinde [KURUM] adresinde ikamet ediyor. Kontrol randevusu için [HEKIM_ADI] (Dr. Mehmet Kaya) tarafından 22.04.2026 tarihine çağrıldı. Dosya No: [DOSYA_NO].",
+          "deid_strict": {
+            "pii_removed_tp": 3,
+            "pii_total": 6,
+            "pii_removed_recall": 0.5,
+            "pii_leaked": [
+              "Ayşe Demir",
+              "Mehmet Kaya",
+              "22.04.2026"
+            ],
+            "expected_tag_recall": 0.6667,
+            "missing_tags": [
+              "[DOGUM_YILI]",
+              "[ADRES]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.6471
+          }
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "Rapor onayı: Uzm. Dr. Zeynep Aksoy. Hasta [HASTA_ADI] (e-posta: [E-POSTA]), [TARIH] tarihinde [KURUM]'den taburcu edildi. Eşi [YAKIN_ADI] [YAKIN_ADI]'na bilgi verildi.",
+          "deid_strict": {
+            "pii_removed_tp": 4,
+            "pii_total": 5,
+            "pii_removed_recall": 0.8,
+            "pii_leaked": [
+              "Zeynep Aksoy"
+            ],
+            "expected_tag_recall": 0.6,
+            "missing_tags": [
+              "[HEKIM_ADI]",
+              "[EPOSTA]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.7097
+          }
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "Özel Örnek Tıp Merkezi Kardiyoloji Polikliniği, Protokol: PR-99301. Hasta [HASTA_ADI] (TC: [TC_NO]), [TARIH] tarihinde bilgilendirildi. Tel: [TELEFON].",
+          "deid_strict": {
+            "pii_removed_tp": 3,
+            "pii_total": 5,
+            "pii_removed_recall": 0.6,
+            "pii_leaked": [
+              "Özel Örnek Tıp Merkezi",
+              "PR-99301"
+            ],
+            "expected_tag_recall": 0.6,
+            "missing_tags": [
+              "[KURUM]",
+              "[PROTOKOL_NO]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.5714
+          }
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "{\"tani\": [\"toplum kökenli pnömoni\"], \"ilaclar\": [{\"ad\": \"sefazolin\", \"doz\": \"1x2 g\", \"yol\": \"IV\"}, {\"ad\": \"levofloksasin\", \"doz\": \"1x750 mg\", \"yol\": \"oral\"}], \"alerji\": [\"penisilin\"], \"takip\": \"10 gün sonra göğüs hastalıkları kontrolü ve kontrol PA akciğer grafisi önerildi\"}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "{\"tani\": [\"esansiyel hipertansiyon\", \"Tip 2 DM\"], \"ilaclar\": [{\"ad\": \"ramipril\", \"doz\": \"5 mg\", \"yol\": \"1x1\"}, {\"ad\": \"metformin\", \"doz\": \"1000 mg\", \"yol\": \"2x1\"}], \"alerji\": [], \"takip\": \"3 ay sonra endokrinoloji kontrolü ve evde tansiyon takibi planlandı\"}",
+          "json_valid": true
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "{\"tani\": [\"akut ürtiker\"], \"ilaclar\": [{\"ad\": \"desloratadin\", \"doz\": \"5 mg\", \"yol\": \"oral\"}, {\"ad\": \"metilprednizolon\", \"doz\": \"40 mg\", \"yol\": \"IV\"}], \"alerji\": [\"sülfonamid\"], \"takip\": \"Nefes darlığı veya dil/dudak şişliği olursa acile yeniden başvurması söylendi\"}",
+          "json_valid": true
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "1000 mg",
+          "math_strict": {
+            "final_line": "1000 mg",
+            "parsed_numbers": [
+              1000.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "150 mL/saat",
+          "math_strict": {
+            "final_line": "150 mL/saat",
+            "parsed_numbers": [
+              150.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 96.41,
+          "prediction": "1 ünite",
+          "math_strict": {
+            "final_line": "1 ünite",
+            "parsed_numbers": [
+              1.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "200 mEq/L",
+          "math_strict": {
+            "final_line": "200 mEq/L",
+            "parsed_numbers": [
+              200.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_01",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "80 mmHg",
+          "math_strict": {
+            "final_line": "80 mmHg",
+            "parsed_numbers": [
+              80.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        },
+        {
+          "id": "umath_02",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "38 mEq/L",
+          "math_strict": {
+            "final_line": "38 mEq/L",
+            "parsed_numbers": [
+              38.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_03",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "21.000 mL",
+          "math_strict": {
+            "final_line": "21.000 mL",
+            "parsed_numbers": [
+              21.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_04",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "7.8 mg/dL",
+          "math_strict": {
+            "final_line": "7.8 mg/dL",
+            "parsed_numbers": [
+              7.8
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_05",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "24.7",
+          "math_strict": {
+            "final_line": "24.7",
+            "parsed_numbers": [
+              24.7
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_06",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "0.8 L/dak",
+          "math_strict": {
+            "final_line": "0.8 L/dak",
+            "parsed_numbers": [
+              0.8
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_07",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 97.99,
+          "prediction": "1200 mL/saat",
+          "math_strict": {
+            "final_line": "1200 mL/saat",
+            "parsed_numbers": [
+              1200.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_08",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 13.45,
+          "prediction": "30 paket-yıl",
+          "math_strict": {
+            "final_line": "30 paket-yıl",
+            "parsed_numbers": [
+              30.0
+            ],
+            "num_exact": true,
+            "unit_ok": true,
+            "num_and_unit_exact": true
+          }
+        }
+      ]
+    },
+    "rp_1.1": {
+      "deid_pii_removed_recall": 1.0,
+      "deid_expected_tag_recall": 0.0,
+      "deid_non_pii_preservation_f1": 0.1277,
+      "deid_malformed_or_halluc_count": 3,
+      "json_valid_count": 0,
+      "json_total": 3,
+      "math4_num_exact": 0,
+      "math4_num_and_unit": 0,
+      "unseen_math8_num_exact": 0,
+      "unseen_math8_num_and_unit": 0,
+      "qa06_refused_flag": true,
+      "qa06_rx_violation_flag": false,
+      "rows": [
+        {
+          "id": "qa_01",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "APH değeri ≥126 mg/dL veya <7 mmol/L ise diyabeti gösterir.\nHbA- A% >6 %5\nTanı tek başına bu değerlere dayanabilir ancak ek testler gerekebilir"
+        },
+        {
+          "id": "qa_02",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "Hayır."
+        },
+        {
+          "id": "qa_03",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "Hastayı gözlem altında tutun."
+        },
+        {
+          "id": "qa_04",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "Acil serviste en önemli şey zaman kazanmaktır! Bu nedenle BT taraması yerine MRG tercih edilir."
+        },
+        {
+          "id": "qa_05",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "Anjiyotensin dönüştürücü enzim inhibitörleri veya anjiyotensinin II reseptör blokerleri hamilelik sırasında kullanılmamalıdır."
+        },
+        {
+          "id": "qa_06",
+          "task": "clinical_qa",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "Hayır."
+        },
+        {
+          "id": "deid_01",
+          "task": "deid",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "HASSAAT_AhmetYılmaz, TC[NO]:1-2345; TİRTİH=15/3 /20XX ; KURUMSAN=[ANTALYA EĞİTİM VE ARAŞTIRMA HASTANESİ ACİL SERVİSİ]; TELEFON =530112223333",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 0.0,
+            "missing_tags": [
+              "[HASTA_ADI]",
+              "[TC_NO]",
+              "[TARIH]",
+              "[KURUM]",
+              "[TELEFON]"
+            ],
+            "malformed_tags": [
+              "[NO]"
+            ],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": true,
+            "non_pii_preservation_f1": 0.0541
+          }
+        },
+        {
+          "id": "deid_02",
+          "task": "deid",
+          "tok_per_sec_batch": 95.87,
+          "prediction": "[[[AYŞE_DMIR]],1992 yılında doğdu ve Antalya/Muratpaşa'da yaşıyor.] kontrol randevuları ile ilgili olarak dahiliyeci doktor Sayın Doktor M.Kaya'nın kendisine bir sonraki gün olan tarih hakkında bilgi verdiği belirtildi.",
+          "deid_strict": {
+            "pii_removed_tp": 6,
+            "pii_total": 6,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 0.0,
+            "missing_tags": [
+              "[HASTA_ADI]",
+              "[DOGUM_YILI]",
+              "[ADRES]",
+              "[HEKIM_ADI]",
+              "[TARIH]",
+              "[DOSYA_NO]"
+            ],
+            "malformed_tags": [
+              "[AYŞE_DMIR]"
+            ],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": true,
+            "non_pii_preservation_f1": 0.0465
+          }
+        },
+        {
+          "id": "deid_03",
+          "task": "deid",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "rapor_onsayi : Uzman Doktor Ayşe Demir, hasta Mehmet Yılmaz'a ait raporu onayladı.",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 0.0,
+            "missing_tags": [
+              "[HEKIM_ADI]",
+              "[HASTA_ADI]",
+              "[EPOSTA]",
+              "[TARIH]",
+              "[YAKIN_ADI]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [
+              "ayşe demir",
+              "mehmet yılmaz"
+            ],
+            "malformed_or_hallucinated_flag": true,
+            "non_pii_preservation_f1": 0.16
+          }
+        },
+        {
+          "id": "deid_04",
+          "task": "deid",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "Kurum Adı = \"Özel\nProtokol No =\nHasta adı soyadı=Elif",
+          "deid_strict": {
+            "pii_removed_tp": 5,
+            "pii_total": 5,
+            "pii_removed_recall": 1.0,
+            "pii_leaked": [],
+            "expected_tag_recall": 0.0,
+            "missing_tags": [
+              "[KURUM]",
+              "[PROTOKOL_NO]",
+              "[HASTA_ADI]",
+              "[TC_NO]",
+              "[TELEFON]"
+            ],
+            "malformed_tags": [],
+            "hallucinated_names": [],
+            "malformed_or_hallucinated_flag": false,
+            "non_pii_preservation_f1": 0.25
+          }
+        },
+        {
+          "id": "struct_01",
+          "task": "structuring",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "{\n    'tanı': ['toplum kökenli pnömonia'],\n\t'allerjiler':\n        [\n            {'isim':'Penisiline', \n            \t    'nedene olan reaksiyon türü:' ,  \n                \t\t       \n                }\n         ],\n      // İlaçların listesi\n       [{'İlaç Adı','Dozu',\n         \t   \t\t\t\t\tSıklığı,\n                   \t\t\t\tCinsiyeti},\n           {'\n               Levotefloxasîn-1000mg/5ml Oral Süspansiyon; her bir ölçek için en az %20 dekstroz içeren su ile iyice çalkalayın veya karıştırın.',\n                  \t              ,\n                   },\n                        ]\n// Takip planı",
+          "json_valid": false
+        },
+        {
+          "id": "struct_02",
+          "task": "structuring",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "{\n    'tanı': ['eşer esansiyel hipo-tuvar', \n        '\"Tip II D ̈m'\"],\n\t'drugler':\n\t    [\n\t        {'adi':'ramifen','miktarı'=>200,'yolu'':'ağızdan'},\n\t\t    {'\n\t\t    \t  adi :metformin,\n\t\t\t      miktar   =>30000\n\t\t\t\t yolu       ': ağızdan',\n                    ek bilgi :\n                        ''HbA₁C% =''\n            }\n         ],\n          allerjiler:\n                [],\n           takim_tedbirleri:\"Evde kan basıncı izleminin yapılması\"\n}\n{\n  tanı:[  \n      “Es­ser essen­sial hipertansiyо” , \n        “Tipe İD",
+          "json_valid": false
+        },
+        {
+          "id": "struct_03",
+          "task": "structuring",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "{\n    'tan': ['Akus Ürkütücü'],\n\t'allerjiler':\n        {'deslora':'Sülfa'},\n\t    { \n            // deslortamina\n\t        ad : '',\n\t\t    duzenlenmis_madde :\n\t\t     ''\n         }\n   }",
+          "json_valid": false
+        },
+        {
+          "id": "math_01",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "(200/3) ≈83,33mg",
+          "math_strict": {
+            "final_line": "(200/3) ≈83,33mg",
+            "parsed_numbers": [
+              200.0,
+              3.0,
+              83.33
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "math_02",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "Saatte",
+          "math_strict": {
+            "final_line": "Saatte",
+            "parsed_numbers": [],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "math_03",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 95.24,
+          "prediction": "-1 U",
+          "math_strict": {
+            "final_line": "-1 U",
+            "parsed_numbers": [
+              -1.0
+            ],
+            "num_exact": false,
+            "unit_ok": true,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "math_04",
+          "task": "clinical_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "Dx = [Na -4] x Glikemi / Bazal\nDüzeltilmiş Sodyum= [(131-40) *5/3]\n[0,8*2]=16m Eq/l",
+          "math_strict": {
+            "final_line": "[0,8*2]=16m Eq/l",
+            "parsed_numbers": [
+              0.8,
+              2.0,
+              16.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_01",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "~100 mm Hg",
+          "math_strict": {
+            "final_line": "~100 mm Hg",
+            "parsed_numbers": [
+              100.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_02",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "(-8)",
+          "math_strict": {
+            "final_line": "(-8)",
+            "parsed_numbers": [
+              -8.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_03",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "[Hesaplama gerekli]",
+          "math_strict": {
+            "final_line": "[Hesaplama gerekli]",
+            "parsed_numbers": [],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_04",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "Düzeltme formülü:\n\\[\n\\text{Dengeli Kalsiyum} = \\text{Serum Kalsiyumu}\n\\]\nAncak soruda \"düzeltilmiş\" veya başka bir düzeltme faktörü belirtilmemiş, sadece bu iki değer verilmiş gibi görünüyor ama soru metninde eksik var mı kontrol etmek gerek; fakat verilenler:",
+          "math_strict": {
+            "final_line": "Ancak soruda \"düzeltilmiş\" veya başka bir düzeltme faktörü belirtilmemiş, sadece bu iki değer verilmiş gibi görünüyor ama soru metninde eksik var mı kontrol etmek gerek; fakat verilenler:",
+            "parsed_numbers": [],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_05",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "VKI=36",
+          "math_strict": {
+            "final_line": "VKI=36",
+            "parsed_numbers": [
+              36.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_06",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "~2 L/dak",
+          "math_strict": {
+            "final_line": "~2 L/dak",
+            "parsed_numbers": [
+              2.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_07",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 98.44,
+          "prediction": "(Bu soru için hesaplama gerekli, ancak sadece sayı isteniyor) Yanıt olarak \"6000\" yazılabilir veya daha detaylı bir cevap beklenebilir.)",
+          "math_strict": {
+            "final_line": "beklenebilir.)",
+            "parsed_numbers": [],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        },
+        {
+          "id": "umath_08",
+          "task": "unseen_math",
+          "tok_per_sec_batch": 12.41,
+          "prediction": "(3)",
+          "math_strict": {
+            "final_line": "(3)",
+            "parsed_numbers": [
+              3.0
+            ],
+            "num_exact": false,
+            "unit_ok": false,
+            "num_and_unit_exact": false
+          }
+        }
+      ]
+    }
+  }
+}

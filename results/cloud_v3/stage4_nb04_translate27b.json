@@ -1,0 +1,90 @@
+{
+  "model_id": "BILGEM-AI/Bilge-gemma3-27b-translate",
+  "load_sec": 306.32,
+  "records": [
+    {
+      "id": "tr_01",
+      "en": "Type 2 diabetes mellitus may be diagnosed based on an HbA1c level of 6.5% or higher, confirmed on a separate day in asymptomatic adults.",
+      "tr": "Tip 2 diyabet, semptom göstermeyen yetişkinlerde, ayrı bir günde yapılan testte HbA1c düzeyinin %6,5 veya daha yüksek olması durumunda teşhis edilebilir.",
+      "elapsed_sec": 6.89,
+      "output_tokens": 45
+    },
+    {
+      "id": "tr_02",
+      "en": "Non-contrast head CT must exclude intracranial hemorrhage before administering intravenous alteplase within 4.5 hours of acute ischemic stroke onset.",
+      "tr": "İntravenöz alteplazın akut iskemik inme başlangıcından sonraki 4,5 saat içinde uygulanmasından önce, kontrast içermeyen kafa BT'si ile intrakraniyal kanama dışlanmalıdır.",
+      "elapsed_sec": 7.85,
+      "output_tokens": 51
+    },
+    {
+      "id": "tr_03",
+      "en": "ACE inhibitors and ARBs are contraindicated during pregnancy because of fetal renal toxicity and teratogenicity risks.",
+      "tr": "ACE inhibitörleri ve ARB'ler, fetal böbrek toksisitesi ve teratojenite riskleri nedeniyle hamilelik sırasında kontrendikedir.",
+      "elapsed_sec": 5.38,
+      "output_tokens": 35
+    },
+    {
+      "id": "tr_04",
+      "en": "Immediate intramuscular epinephrine into the anterolateral thigh is the first-line life-saving treatment for anaphylaxis.",
+      "tr": "Anafilaksi tedavisinde ilk basamakta, anterolateral uyluğa hemen kas içi epinefrin uygulanması gerekir.",
+      "elapsed_sec": 4.52,
+      "output_tokens": 29
+    },
+    {
+      "id": "tr_05",
+      "en": "According to KDIGO criteria, acute kidney injury is defined by a rise in serum creatinine of at least 0.3 mg/dL within 48 hours.",
+      "tr": "KDIGO kriterlerine göre akut böbrek hasarı, 48 saat içinde serum kreatinin düzeyinde en az 0,3 mg/dL'lik bir artış olarak tanımlanıyor.",
+      "elapsed_sec": 6.45,
+      "output_tokens": 42
+    },
+    {
+      "id": "tr_06",
+      "en": "In adults with community-acquired pneumonia and severe penicillin allergy, a respiratory fluoroquinolone such as levofloxacin is an alternative option.",
+      "tr": "Toplum kaynaklı zatürre ve ciddi penisilin alerjisi olan yetişkinlerde levofloksasin gibi solunum yolu florokinolonları alternatif bir seçenektir.",
+      "elapsed_sec": 5.86,
+      "output_tokens": 38
+    },
+    {
+      "id": "tr_07",
+      "en": "In diabetic ketoacidosis, intravenous insulin infusion must be withheld until serum potassium is corrected above 3.3 mEq/L.",
+      "tr": "Diyabetik ketoasidozda, serum potasyumu 3,3 mEq/L'nin üzerine düzeltilmeden intravenöz insülin infüzyonu yapılmamalıdır.",
+      "elapsed_sec": 6.74,
+      "output_tokens": 44
+    },
+    {
+      "id": "tr_08",
+      "en": "For patients taking warfarin without active bleeding whose INR is between 4.5 and 10, holding doses and monitoring INR closely is generally recommended.",
+      "tr": "Aktif kanaması olmayan ve INR değeri 4,5 ile 10 arasında olan varfarin kullanan hastalarda genellikle dozun kesilmesi ve INR'nin yakından izlenmesi öneriliyor.",
+      "elapsed_sec": 6.6,
+      "output_tokens": 43
+    },
+    {
+      "id": "tr_09",
+      "en": "Oral amoxicillin at 50 mg/kg/day divided into two equal doses is commonly prescribed for selected pediatric bacterial infections.",
+      "tr": "Seçilmiş pediatrik bakteriyel enfeksiyonlar için genellikle günde iki eşit dozda 50 mg/kg/gün oral amoksisilin reçete edilir.",
+      "elapsed_sec": 5.71,
+      "output_tokens": 37
+    },
+    {
+      "id": "tr_10",
+      "en": "Using the Katz formula, serum sodium is adjusted upward by 1.6 mEq/L for every 100 mg/dL increase in blood glucose above normal.",
+      "tr": "Katz formülüne göre, serum sodyumu normalin üzerindeki her 100 mg/dL kan şekeri artışı için 1,6 mEq/L yukarı doğru ayarlanır.",
+      "elapsed_sec": 6.77,
+      "output_tokens": 44
+    },
+    {
+      "id": "tr_11",
+      "en": "When suspected bacterial meningitis requires cranial CT that delays lumbar puncture, empiric IV antibiotics should begin immediately after drawing blood cultures.",
+      "tr": "Bakteriyel menenjit şüphesiyle kranial BT'nin lomber ponksiyonu geciktirmesi gerektiğinde, kan kültürleri alındıktan hemen sonra ampirik IV antibiyotiklere başlanmalıdır.",
+      "elapsed_sec": 7.48,
+      "output_tokens": 49
+    },
+    {
+      "id": "tr_12",
+      "en": "Oral anticoagulation should be evaluated in patients with non-valvular atrial fibrillation based on their CHA2DS2-VASc stroke risk score.",
+      "tr": "Oral antikoagülasyon, kapak dışı atriyal fibrilasyonu olan hastalarda CHA2DS2-VASc inme risk skoruna göre değerlendirilmelidir.",
+      "elapsed_sec": 6.02,
+      "output_tokens": 39
+    }
+  ]
+}
